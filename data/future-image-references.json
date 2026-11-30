@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-11-29T07:33:07.207Z",
+  "checkedAt": "2026-11-30T08:29:47.460Z",
   "gameVersion": "ba413b66ea0d",
   "images": [
     {
@@ -19286,9 +19286,9 @@
       "url": "https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/index-BfjxBmUo.js",
+          "url": "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
-          "sha256": "3e3590bc88a719463ef84943b80d46f638387406f75b5640cb92eedaf8b5409b",
+          "sha256": "dbea1687575519e3a0fccaa71482a62dc776600f71f98e2ee739dd8a76b87fba",
           "gameVersion": "ba413b66ea0d"
         }
       ],
@@ -19328,14 +19328,70 @@
       "url": "https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/CreatorsPage-CFn0sVbP.js",
+          "url": "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
-          "sha256": "fd7243af912697b35f63edf6735621aa3fe8771f20c835037a805b3ae6b0b3c0",
+          "sha256": "dbea1687575519e3a0fccaa71482a62dc776600f71f98e2ee739dd8a76b87fba",
           "gameVersion": "ba413b66ea0d"
         }
       ],
       "observationIds": [
         "8f833ccdbfff0baa6b76f21b0fdf1911de181aec3f084d8c46813f6988f44ed0"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=16322733",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/DiscordPage-BTwIbMqi.js",
+          "path": "reference: https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=16322733",
+          "sha256": "3ca87f71ebb544a994d605d22b36a39b61fe8353f3a88a79792fcdded5680c7b",
+          "gameVersion": "ba413b66ea0d"
+        }
+      ],
+      "observationIds": [
+        "551376e3f5947c5aad24faf4235916c3ad7b590f97f83f1cfe38fb9ff80cc246"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/DiscordPage-BTwIbMqi.js",
+          "path": "reference: https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
+          "sha256": "3ca87f71ebb544a994d605d22b36a39b61fe8353f3a88a79792fcdded5680c7b",
+          "gameVersion": "ba413b66ea0d"
+        }
+      ],
+      "observationIds": [
+        "8eb47587d77247ab6814737a563e2e4217194c7679b56ecc3d8ca45a969f5d2c"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/DiscordPage-BTwIbMqi.js",
+          "path": "reference: https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
+          "sha256": "3ca87f71ebb544a994d605d22b36a39b61fe8353f3a88a79792fcdded5680c7b",
+          "gameVersion": "ba413b66ea0d"
+        }
+      ],
+      "observationIds": [
+        "7d97af0659e911336bbf4735aa2321dab634d36505cbfc247ad00f39c3822e2c"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
+          "path": "reference: https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
+          "sha256": "dbea1687575519e3a0fccaa71482a62dc776600f71f98e2ee739dd8a76b87fba",
+          "gameVersion": "ba413b66ea0d"
+        }
+      ],
+      "observationIds": [
+        "ec43c21992e4242f99978ca41f1aa15823bca946be0983b1305ea1f1b4ee97c1"
       ]
     },
     {
@@ -35338,62 +35394,6 @@
       ],
       "observationIds": [
         "f8de31ed0f94867c41bd4c1c9f43dff5dc902c53ce8ee35e4204b50b5cfcc3e9"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=16322733",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/DiscordPage-CD4Ihmxp.js",
-          "path": "reference: https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=16322733",
-          "sha256": "de3c77ec75519c6b2bb50f2454df78864c9dd2a60c6f8c36cf21662637fb1544",
-          "gameVersion": "ba413b66ea0d"
-        }
-      ],
-      "observationIds": [
-        "551376e3f5947c5aad24faf4235916c3ad7b590f97f83f1cfe38fb9ff80cc246"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/DiscordPage-CD4Ihmxp.js",
-          "path": "reference: https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
-          "sha256": "de3c77ec75519c6b2bb50f2454df78864c9dd2a60c6f8c36cf21662637fb1544",
-          "gameVersion": "ba413b66ea0d"
-        }
-      ],
-      "observationIds": [
-        "8eb47587d77247ab6814737a563e2e4217194c7679b56ecc3d8ca45a969f5d2c"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/DiscordPage-CD4Ihmxp.js",
-          "path": "reference: https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
-          "sha256": "de3c77ec75519c6b2bb50f2454df78864c9dd2a60c6f8c36cf21662637fb1544",
-          "gameVersion": "ba413b66ea0d"
-        }
-      ],
-      "observationIds": [
-        "7d97af0659e911336bbf4735aa2321dab634d36505cbfc247ad00f39c3822e2c"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
-          "path": "reference: https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
-          "sha256": "1a3dfa0eb377b6b7c7d46a9d195f71e7da893103e9fcef317881d54420af3022",
-          "gameVersion": "ba413b66ea0d"
-        }
-      ],
-      "observationIds": [
-        "ec43c21992e4242f99978ca41f1aa15823bca946be0983b1305ea1f1b4ee97c1"
       ]
     },
     {
