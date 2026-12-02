@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-01T02:14:17.570Z",
-  "gameVersion": "ba413b66ea0d",
+  "checkedAt": "2026-12-02T02:41:48.583Z",
+  "gameVersion": "ed20c1c5ee01",
   "content": {
     "url": "https://stonestorm.gg/api/content",
-    "sha256": "70251653723bc5789321d1152b98e39359784aef2fa8f04e7705dd5d466ac613",
-    "etag": "\"-_cjx7j1-qlmI8r7y1ty-MEoqz_.Fys01pZfIT-gzip\"",
+    "sha256": "09e2e598dd0ec65030301f5be1f70f6c61784a738626ab6674d6bb3dcbbbaf9d",
+    "etag": "\"99RH0KS-aTAPkSVRL2G0mn7nqBs.p_yH_lpYDk-gzip\"",
     "lastModified": null
   },
   "resources": {
     "https://stonestorm.gg/": {
       "url": "https://stonestorm.gg/",
-      "status": 304,
+      "status": "stale",
       "etag": null,
       "lastModified": "Sun, 29 Nov 2026 01:01:45 GMT",
       "sha256": "b3ad2357935925457174b7b4b4197bec951a95482492e9cc4c6f192badfee1bc",
@@ -65,7 +65,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "official": [],
       "unchanged": true
     },
@@ -73,7 +73,7 @@
       "url": "https://stonestorm.gg/apple-touch-icon.png",
       "kind": "image-reference",
       "downloaded": false,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "discoveredFrom": "https://stonestorm.gg/",
       "referenceSourceHash": "b3ad2357935925457174b7b4b4197bec951a95482492e9cc4c6f192badfee1bc"
     },
@@ -81,7 +81,7 @@
       "url": "https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
       "kind": "image-reference",
       "downloaded": false,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "discoveredFrom": "https://stonestorm.gg/",
       "referenceSourceHash": "b3ad2357935925457174b7b4b4197bec951a95482492e9cc4c6f192badfee1bc"
     },
@@ -89,7 +89,7 @@
       "url": "https://stonestorm.gg/landing/hero/landing_key_v2-1920.webp?v=9e49f5ee",
       "kind": "image-reference",
       "downloaded": false,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "discoveredFrom": "https://stonestorm.gg/",
       "referenceSourceHash": "b3ad2357935925457174b7b4b4197bec951a95482492e9cc4c6f192badfee1bc"
     },
@@ -97,7 +97,7 @@
       "url": "https://stonestorm.gg/landing/hero/landing_key_v2_mobile-1080.webp?v=9e49f5ee",
       "kind": "image-reference",
       "downloaded": false,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "discoveredFrom": "https://stonestorm.gg/",
       "referenceSourceHash": "b3ad2357935925457174b7b4b4197bec951a95482492e9cc4c6f192badfee1bc"
     },
@@ -106,8 +106,8 @@
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
-      "referenceSourceHash": "dbea1687575519e3a0fccaa71482a62dc776600f71f98e2ee739dd8a76b87fba"
+      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js",
+      "referenceSourceHash": "08a8c9e9dba7b95948dfb3f98cd156aa7935b8018c8c97564c6fa7f4cd45493b"
     },
     "https://stonestorm.gg/assets/index-CWqsJPho.js": {
       "url": "https://stonestorm.gg/assets/index-CWqsJPho.js",
@@ -1554,7 +1554,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.en-Bn_Rh3kA.js": {
@@ -1567,7 +1567,7 @@
       "references": [],
       "kind": "en-localization",
       "language": "en",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/badge/verify": "Verify",
@@ -2202,7 +2202,7 @@
       "references": [],
       "kind": "hu-localization",
       "language": "hu",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/badge/verify": "Megerősítés",
@@ -2837,7 +2837,7 @@
       "references": [],
       "kind": "graphics-manifest",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": null,
       "artEntries": [
@@ -14855,7 +14855,7 @@
       "references": [],
       "kind": "en-localization",
       "language": "en",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/att/title": "Boss attempts",
@@ -15353,7 +15353,7 @@
       "references": [],
       "kind": "hu-localization",
       "language": "hu",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/att/title": "Boss-próbák",
@@ -17371,7 +17371,7 @@
       "references": [],
       "kind": "en-localization",
       "language": "en",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/access/title": "The game is in a closed test",
@@ -19542,7 +19542,7 @@
       "references": [],
       "kind": "hu-localization",
       "language": "hu",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/access/title": "A játék még zárt tesztben van",
@@ -28111,7 +28111,7 @@
       ],
       "kind": "en-localization",
       "language": "en",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/activeplay/coins_one": "{{count}} Storm Coin",
@@ -35058,7 +35058,7 @@
       ],
       "kind": "hu-localization",
       "language": "hu",
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "analysisVersion": 1,
       "localeEntries": {
         "/achv/tab": "Teljesítmények",
@@ -46009,7 +46009,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.bg-DInqVJzC.js": {
@@ -46022,7 +46022,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.cs-CGijAlAj.js": {
@@ -46035,7 +46035,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.da-CETLF8XP.js": {
@@ -46048,7 +46048,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.de-pfQSNw3e.js": {
@@ -46061,7 +46061,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.el-mMcRwHMu.js": {
@@ -46074,7 +46074,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.es-EluwiWsF.js": {
@@ -46087,7 +46087,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.et-DMnN317k.js": {
@@ -46100,7 +46100,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.fi-D2y0Fy02.js": {
@@ -46113,7 +46113,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.fr-DKOeq1yY.js": {
@@ -46126,7 +46126,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.hr-BjJazc_7.js": {
@@ -46139,7 +46139,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.it-Cj_X92dp.js": {
@@ -46152,7 +46152,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.lt-39Amvd7X.js": {
@@ -46165,7 +46165,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.mk-CQ73o9UH.js": {
@@ -46178,7 +46178,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.nb-C0N5A0sv.js": {
@@ -46191,7 +46191,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.nl-BtwXAmNa.js": {
@@ -46204,7 +46204,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.pl-AGIedAjT.js": {
@@ -46217,7 +46217,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.pt-Bp0orbyJ.js": {
@@ -46230,7 +46230,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.pt-BR-DfK511rt.js": {
@@ -46243,7 +46243,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.ro-Bpgsg4uj.js": {
@@ -46256,7 +46256,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.ru-BqKfcN4f.js": {
@@ -46269,7 +46269,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.sk-HXEE-hY_.js": {
@@ -46282,7 +46282,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.sl-vjUixAiW.js": {
@@ -46295,7 +46295,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.sq-CVYa96Yf.js": {
@@ -46308,7 +46308,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.sr-B8l_6Ybf.js": {
@@ -46321,7 +46321,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.sv-DXDf2bb1.js": {
@@ -46334,7 +46334,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.tr-CmN4Thnk.js": {
@@ -46347,7 +46347,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/account.uk-B1hiwYAp.js": {
@@ -46360,7 +46360,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/ar-B23idmXb.js": {
@@ -46373,14 +46373,14 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/audio-switch-xXzuJB_b.css": {
       "url": "https://stonestorm.gg/assets/audio-switch-xXzuJB_b.css",
       "status": 200,
-      "etag": "W/\"dn6gld80pse8-lt\"",
-      "lastModified": "Sat, 28 Nov 2026 01:39:26 GMT",
+      "etag": "W/\"dn9mc67s32m8-lt\"",
+      "lastModified": "Tue, 01 Dec 2026 18:47:32 GMT",
       "sha256": "cf9af6289e475080e4c5178ab0d5f3d42d57de568c927d8c180e402be25d3cf4",
       "bytes": 785,
       "references": [],
@@ -46420,7 +46420,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/backdrops-DjjEWJcE.js": {
@@ -46435,7 +46435,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/bg-CEuwfomt.js": {
@@ -46448,7 +46448,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boot-DknDbRzI.js": {
@@ -46470,7 +46470,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.ar-DnDLZNp9.js": {
@@ -46483,7 +46483,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.bg-n25mo7x3.js": {
@@ -46496,7 +46496,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.cs-BkeJ_0ge.js": {
@@ -46509,7 +46509,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.da-eHdqiDtR.js": {
@@ -46522,7 +46522,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.de-C1ujt7rf.js": {
@@ -46535,7 +46535,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.el-CTcoTHAS.js": {
@@ -46548,7 +46548,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.es-BEuZra2G.js": {
@@ -46561,7 +46561,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.et-CwpI-mpt.js": {
@@ -46574,7 +46574,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.fi-oJOoDd__.js": {
@@ -46587,7 +46587,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.fr-x5EMkD2w.js": {
@@ -46600,7 +46600,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.hr-DA8RGemn.js": {
@@ -46613,7 +46613,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.it-D75UYSgk.js": {
@@ -46626,7 +46626,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.lt-BOBmwqiB.js": {
@@ -46639,7 +46639,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.mk-I97KQyok.js": {
@@ -46652,7 +46652,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.nb-DF-mtZ5w.js": {
@@ -46665,7 +46665,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.nl-BuaL1rNn.js": {
@@ -46678,7 +46678,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.pl-DZ_qZsUo.js": {
@@ -46691,7 +46691,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.pt-BR-DLVi2SGq.js": {
@@ -46704,7 +46704,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.pt-D4ZLqOru.js": {
@@ -46717,7 +46717,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.ro-SiFpaPvf.js": {
@@ -46730,7 +46730,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.ru-Dii3vXxT.js": {
@@ -46743,7 +46743,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.sk-DE5xBsLl.js": {
@@ -46756,7 +46756,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.sl-0mHpxkcY.js": {
@@ -46769,7 +46769,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.sq-nYZ_NG8x.js": {
@@ -46782,7 +46782,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.sr-C6DZvaun.js": {
@@ -46795,7 +46795,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.sv-DywqjQf9.js": {
@@ -46808,7 +46808,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.tr-1rzuE5ST.js": {
@@ -46821,7 +46821,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/boss.uk-Rc8GXmXx.js": {
@@ -46834,7 +46834,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/BrandMark-Dtq4TJXM.js": {
@@ -46849,7 +46849,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/bridge-DjRGjeT7.js": {
@@ -46871,7 +46871,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js": {
@@ -46899,7 +46899,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/collect-CqOY1Fb5.js": {
@@ -46962,7 +46962,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50": {
@@ -46970,16 +46970,16 @@
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/ComingSoonPage-BlwHJxYs.js",
-      "referenceSourceHash": "e62eff8f3e96232cb075c9bab84aec8464bf82ebf2c043d6d520171fb343f084"
+      "discoveredFrom": "https://stonestorm.gg/assets/ComingSoonPage-D2TJz4Bx.js",
+      "referenceSourceHash": "c9a23854d067ba583684809524ba6930a569be94e6c39c9d76cb0c6f7fac20b4"
     },
     "https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441": {
       "url": "https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/ComingSoonPage-BlwHJxYs.js",
-      "referenceSourceHash": "e62eff8f3e96232cb075c9bab84aec8464bf82ebf2c043d6d520171fb343f084"
+      "discoveredFrom": "https://stonestorm.gg/assets/ComingSoonPage-D2TJz4Bx.js",
+      "referenceSourceHash": "c9a23854d067ba583684809524ba6930a569be94e6c39c9d76cb0c6f7fac20b4"
     },
     "https://stonestorm.gg/assets/community.ar-C-wl4s_G.js": {
       "url": "https://stonestorm.gg/assets/community.ar-C-wl4s_G.js",
@@ -47355,12 +47355,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/consent-BM99f_pM.css": {
       "url": "https://stonestorm.gg/assets/consent-BM99f_pM.css",
-      "status": 304,
+      "status": "stale",
       "etag": "\"dmwtrmpqk3dc-1c1\"",
       "lastModified": "Mon, 16 Nov 2026 17:52:11 GMT",
       "sha256": "0c083f6b53bbaa38a01a8684a115ed059d9cd5f6d1dd6b95ad2a693beaa2a0c3",
@@ -47386,7 +47386,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/constants-De0gJKRt.js": {
@@ -47428,7 +47428,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/creator-hub-Cj3isMZq.js": {
@@ -47823,7 +47823,7 @@
     },
     "https://stonestorm.gg/assets/CreatorApplyInGame-Dim7-bGp.css": {
       "url": "https://stonestorm.gg/assets/CreatorApplyInGame-Dim7-bGp.css",
-      "status": 200,
+      "status": 304,
       "etag": "W/\"dn7af1opjcow-ka\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "c20a9b354f350dfb5c2abcacbff903599c84539d6a1b62eb8bca7a8d608e5269",
@@ -47832,7 +47832,8 @@
       "kind": "public-client",
       "language": null,
       "observedThisCheck": true,
-      "official": []
+      "official": [],
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CreatorApplyInGame-DxtffScy.js": {
       "url": "https://stonestorm.gg/assets/CreatorApplyInGame-DxtffScy.js",
@@ -47847,7 +47848,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/CreatorSection-CkW7cmri.js": {
@@ -47884,7 +47885,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/CreatorsPage-BAImS2HM.js": {
@@ -47905,7 +47906,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3": {
@@ -47913,12 +47914,12 @@
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
-      "referenceSourceHash": "dbea1687575519e3a0fccaa71482a62dc776600f71f98e2ee739dd8a76b87fba"
+      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js",
+      "referenceSourceHash": "08a8c9e9dba7b95948dfb3f98cd156aa7935b8018c8c97564c6fa7f4cd45493b"
     },
     "https://stonestorm.gg/assets/CreatorsPage-CO8XcDp7.css": {
       "url": "https://stonestorm.gg/assets/CreatorsPage-CO8XcDp7.css",
-      "status": 200,
+      "status": 304,
       "etag": "\"dn7af2lsaakg-133\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "97b2ee40e27024f9cc26beb90d2a104cf4118ea91f5516abc3220a434d63a315",
@@ -47927,7 +47928,8 @@
       "kind": "public-client",
       "language": null,
       "observedThisCheck": true,
-      "official": []
+      "official": [],
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/cs-CS9W0r0I.js": {
       "url": "https://stonestorm.gg/assets/cs-CS9W0r0I.js",
@@ -47939,7 +47941,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/da-DmIKLDLd.js": {
@@ -47952,7 +47954,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/de-C8FAoSSO.js": {
@@ -47965,7 +47967,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/depth-Cqm5fsno.js": {
@@ -47980,7 +47982,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/discord-B9U591cZ.js": {
@@ -47997,7 +47999,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/discord-DCoVKkhV.js": {
@@ -48025,7 +48027,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js": {
@@ -48043,7 +48045,7 @@
     },
     "https://stonestorm.gg/assets/DiscordPage-B0K9OqCS.css": {
       "url": "https://stonestorm.gg/assets/DiscordPage-B0K9OqCS.css",
-      "status": 200,
+      "status": 304,
       "etag": "\"dn7af2lsaakg-1cf\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "c4ec7b943ff3661544b2acbd9b68df840eff26038cdc2642db7094679c03aaf7",
@@ -48052,7 +48054,8 @@
       "kind": "public-client",
       "language": null,
       "observedThisCheck": true,
-      "official": []
+      "official": [],
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/DiscordPage-CD4Ihmxp.js": {
       "url": "https://stonestorm.gg/assets/DiscordPage-CD4Ihmxp.js",
@@ -48079,7 +48082,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=16322733": {
@@ -48087,24 +48090,24 @@
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-BTwIbMqi.js",
-      "referenceSourceHash": "3ca87f71ebb544a994d605d22b36a39b61fe8353f3a88a79792fcdded5680c7b"
+      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js",
+      "referenceSourceHash": "08a8c9e9dba7b95948dfb3f98cd156aa7935b8018c8c97564c6fa7f4cd45493b"
     },
     "https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789": {
       "url": "https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-BTwIbMqi.js",
-      "referenceSourceHash": "3ca87f71ebb544a994d605d22b36a39b61fe8353f3a88a79792fcdded5680c7b"
+      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js",
+      "referenceSourceHash": "08a8c9e9dba7b95948dfb3f98cd156aa7935b8018c8c97564c6fa7f4cd45493b"
     },
     "https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789": {
       "url": "https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
       "kind": "image-reference",
       "downloaded": false,
       "observedThisCheck": true,
-      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-BTwIbMqi.js",
-      "referenceSourceHash": "3ca87f71ebb544a994d605d22b36a39b61fe8353f3a88a79792fcdded5680c7b"
+      "discoveredFrom": "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js",
+      "referenceSourceHash": "08a8c9e9dba7b95948dfb3f98cd156aa7935b8018c8c97564c6fa7f4cd45493b"
     },
     "https://stonestorm.gg/assets/docs-DmaeUGH1.js": {
       "url": "https://stonestorm.gg/assets/docs-DmaeUGH1.js",
@@ -48131,7 +48134,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/el-BeyY2r80.js": {
@@ -48144,7 +48147,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/es-BpCdgwP9.js": {
@@ -48157,7 +48160,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/et-BmeMH-Sn.js": {
@@ -48170,7 +48173,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/events-D9VfRtEl.js": {
@@ -48185,7 +48188,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/fi-BahIyQKd.js": {
@@ -48198,7 +48201,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false,
+      "observedThisCheck": true,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.ar-Bfmp4TU0.js": {
@@ -48211,7 +48214,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.bg-w_yI3av7.js": {
@@ -48224,7 +48227,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.cs-CmU0Nmrl.js": {
@@ -48237,7 +48240,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.da-CpFKeWgo.js": {
@@ -48250,7 +48253,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.de-Cfp9HJSe.js": {
@@ -48263,7 +48266,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.el-A6ivXGuj.js": {
@@ -48276,7 +48279,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.es-4p4Rgko_.js": {
@@ -48289,7 +48292,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.et-CfZh5sD-.js": {
@@ -48302,7 +48305,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.fi-CCj0PgnE.js": {
@@ -48315,7 +48318,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.fr-CU59vAPC.js": {
@@ -48328,7 +48331,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.hr-gCQiDoTh.js": {
@@ -48341,7 +48344,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.it-B9XEQJW6.js": {
@@ -48354,7 +48357,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.lt-DQCUte69.js": {
@@ -48367,7 +48370,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.mk-Cqvu-4Kw.js": {
@@ -48380,7 +48383,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.nb-CD1EoSkX.js": {
@@ -48393,7 +48396,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.nl-COHL4qyQ.js": {
@@ -48406,7 +48409,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.pl-DuJyloU_.js": {
@@ -48419,7 +48422,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.pt-BR-D8_OtLcx.js": {
@@ -48432,7 +48435,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.pt-onT9jz5e.js": {
@@ -48445,7 +48448,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.ro-DHyeZLcn.js": {
@@ -48458,7 +48461,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.ru-Dj_JQBTh.js": {
@@ -48471,7 +48474,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.sk-Bkkh96WE.js": {
@@ -48484,7 +48487,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.sl-BP8rCDHP.js": {
@@ -48497,7 +48500,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.sq-BK2NGYOm.js": {
@@ -48510,7 +48513,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.sr-CFqHVmoy.js": {
@@ -48523,7 +48526,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.sv-t1ZYg-j-.js": {
@@ -48536,7 +48539,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.tr-CkhpeeLg.js": {
@@ -48549,7 +48552,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/forge.uk-1lOLEXIZ.js": {
@@ -48562,7 +48565,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/fr-C5cV7ags.js": {
@@ -48943,13 +48946,13 @@
       "url": "https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
       "kind": "image-reference",
       "downloaded": false,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "discoveredFrom": "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
       "referenceSourceHash": "dbea1687575519e3a0fccaa71482a62dc776600f71f98e2ee739dd8a76b87fba"
     },
     "https://stonestorm.gg/assets/index-CpmCamup.js": {
       "url": "https://stonestorm.gg/assets/index-CpmCamup.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph1h9pwo-e3i\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "0bff0e1887976a4de5b1dc361e44fd890f0fc33eb56dd08965ed2bf781b97485",
@@ -49015,11 +49018,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/AccessPage-CxV5M2dG.js": {
       "url": "https://stonestorm.gg/assets/AccessPage-CxV5M2dG.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-iu\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "d4fd6fa8f5c8f38006e9344871085acc7e4e8015e622820a36f42a6d4b68dc2c",
@@ -49033,11 +49037,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/AccountPage-B52r09rq.js": {
       "url": "https://stonestorm.gg/assets/AccountPage-B52r09rq.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-7kc\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "6ea56b795f32988d5bdc68e807e92f012d78bd0945fc423f37b67cdcbb78b2e9",
@@ -49102,11 +49107,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/AccountPanel-DiAwtVkx.js": {
       "url": "https://stonestorm.gg/assets/AccountPanel-DiAwtVkx.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph15yhcx-hd\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "6d1711fb563740a1d4019c6a3f3d468411978d3b6a3a7eab7dec1b3a6e05e2e7",
@@ -49119,11 +49125,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/achievements-DQB-U27l.js": {
       "url": "https://stonestorm.gg/assets/achievements-DQB-U27l.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph1bwtfq-ab\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "5f354b36fe4e414006563c3754c9c3f1f4daf13a41f8b169d6f925f7f5a37852",
@@ -49133,11 +49140,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/AlchemistPanel-Bjn7Cety.js": {
       "url": "https://stonestorm.gg/assets/AlchemistPanel-Bjn7Cety.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-2l2\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "eb56bfcedf7aa787ef1151cedf9b5d31869aa34fb60e1ded2d279f2e6590a734",
@@ -49180,11 +49188,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/AmbientFx-DC-KiVap.js": {
       "url": "https://stonestorm.gg/assets/AmbientFx-DC-KiVap.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-gq\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "cc60bae283b68c8f1aace2723bcfc6bb0eb637333649ef13efaf408970db92df",
@@ -49204,11 +49213,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/api-DJkYKO-G.js": {
       "url": "https://stonestorm.gg/assets/api-DJkYKO-G.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph1bwtfq-fb\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "53ab53a79ff552ff8a82ba12d7039a4c302d04a0f9419241b75be9c1a994d5f3",
@@ -49218,11 +49228,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/appstore-CpT21zbU.js": {
       "url": "https://stonestorm.gg/assets/appstore-CpT21zbU.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph1bwtfq-t3\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "55be0277679c47441090f5d38e17ac0372054faaa6f90931387e25ae56bde8ff",
@@ -49234,11 +49245,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/arena-CeWVQZYA.js": {
       "url": "https://stonestorm.gg/assets/arena-CeWVQZYA.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph1ci91m-ak\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "38e3091433c85500140d0f4e4a349c8214a66bd5eb77975170e3477afa35a000",
@@ -49248,11 +49260,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ArenaPage-B8fj-8xE.js": {
       "url": "https://stonestorm.gg/assets/ArenaPage-B8fj-8xE.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-ehu\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "7a454afaacf048eece09157a898e14690801f1f814dc554043fc978aede4dbb3",
@@ -49332,11 +49345,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ArenaPetCard-CCYjBpuz.js": {
       "url": "https://stonestorm.gg/assets/ArenaPetCard-CCYjBpuz.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-1bg\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "6eb22e5d755bd8a2f0cb00beac7faba3bf8b5a9151fd0d88f36b06581c238835",
@@ -49349,11 +49363,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/better-spot-C9-Fo22R.js": {
       "url": "https://stonestorm.gg/assets/better-spot-C9-Fo22R.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph1ci91m-kt\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "29092b33b3ab883e81dfcc34bb1ff4633d20f8bfe7ddc3b97c8b46620ba0c254",
@@ -49363,11 +49378,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BiologistPanel-BzlxBZEK.js": {
       "url": "https://stonestorm.gg/assets/BiologistPanel-BzlxBZEK.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-370\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "45bac23b3caf56ed821f0cb9e4febce28cfa13a8af3cfc20a35d7986e4c55c32",
@@ -49396,11 +49412,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BlockConfirm-BgIEoXLv.js": {
       "url": "https://stonestorm.gg/assets/BlockConfirm-BgIEoXLv.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph15yhcx-gm\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "1fbc1470a04dc0727b281cfe1965d8d9f5a09f94cd09e3c89ed1c1c4e6a5e091",
@@ -49410,11 +49427,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/blocks-store-CGWTTTPC.js": {
       "url": "https://stonestorm.gg/assets/blocks-store-CGWTTTPC.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph1ci91m-gn\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "519dd19c58b345784bf197c2066148675f889afe641054a49859208acd61e49a",
@@ -49425,11 +49443,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BoardPanel-C-RnQkhc.js": {
       "url": "https://stonestorm.gg/assets/BoardPanel-C-RnQkhc.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-2fu\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "6d38d7e6df323a3951cf2cd74d46080d8f55963e6f2fd8365ed7fbeda8619911",
@@ -49462,11 +49481,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BoardTable-BBCJiwnm.js": {
       "url": "https://stonestorm.gg/assets/BoardTable-BBCJiwnm.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-h9\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "a77406aaa7cbf1e23727a475664335c631a8412dce8623143468652ec349c995",
@@ -49476,7 +49496,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/boss-brave-DgX_VdXG.js": {
       "url": "https://stonestorm.gg/assets/boss-brave-DgX_VdXG.js",
@@ -49493,7 +49514,7 @@
     },
     "https://stonestorm.gg/assets/bossdark-D3A5JG5d.js": {
       "url": "https://stonestorm.gg/assets/bossdark-D3A5JG5d.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph1dp49d-bv\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "1d8ea41231c216180e3d9f3b513a1520706020dbf0f7bd692c6bf531b4111a7c",
@@ -49503,11 +49524,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BulkSell-C3lcCQjy.js": {
       "url": "https://stonestorm.gg/assets/BulkSell-C3lcCQjy.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-136\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "b8f7aac28daeed06d61695118e12cc77fe4f78cfbf72e3b24a1e7758059fbfbc",
@@ -49520,11 +49542,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CaptainPanel-BcdFOmGo.js": {
       "url": "https://stonestorm.gg/assets/CaptainPanel-BcdFOmGo.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph16jwys-2c7\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "23541195ef8a4ad7568ce249767ea5d514158f0a4fce7a4d11ec78d114174b7e",
@@ -49556,11 +49579,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/challenge-store-BqFjX_7u.js": {
       "url": "https://stonestorm.gg/assets/challenge-store-BqFjX_7u.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph1dp49d-8f\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "538ac5499bbc9262dfe376c48e7b1f89e4ca895bf8bc951b80cded651b128ae1",
@@ -49570,7 +49594,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/char-mods-BRU8F7Xa.js": {
       "url": "https://stonestorm.gg/assets/char-mods-BRU8F7Xa.js",
@@ -49590,7 +49615,7 @@
     },
     "https://stonestorm.gg/assets/char-view-B-Ch3EGa.js": {
       "url": "https://stonestorm.gg/assets/char-view-B-Ch3EGa.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph1dp49d-14b\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "4b9b65727b25374c6a3e371dbc3d103c40ee96831026238e6c312b6754b0eb71",
@@ -49624,11 +49649,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CharacterPage-BlgrPXTN.js": {
       "url": "https://stonestorm.gg/assets/CharacterPage-BlgrPXTN.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph16jwys-pr1\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "cb8402595ad213a08f6d8afc18c4c036418b99f51020239111e9efc92bfa0a41",
@@ -49713,11 +49739,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BestiaryPanel-BTvEzAZL.js": {
       "url": "https://stonestorm.gg/assets/BestiaryPanel-BTvEzAZL.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph15yhcx-13j\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "f67d43780d032041e42ec8e9fa4093faa6757a2ce45a7572b416733a05dec550",
@@ -49745,7 +49772,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CharacterPage-CbWjg-4K.css": {
       "url": "https://stonestorm.gg/assets/CharacterPage-CbWjg-4K.css",
@@ -49757,12 +49785,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "official": []
     },
     "https://stonestorm.gg/assets/CharacterSelectPage-B1lm2hbV.js": {
       "url": "https://stonestorm.gg/assets/CharacterSelectPage-B1lm2hbV.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph16jwys-3aw\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "a3622c2051283b894999a1a865987803223163940a48901eeeb65f890d388964",
@@ -49790,7 +49818,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/chase-model--ZRinXly.js": {
       "url": "https://stonestorm.gg/assets/chase-model--ZRinXly.js",
@@ -49809,7 +49838,7 @@
     },
     "https://stonestorm.gg/assets/chat-B1TIpFVv.js": {
       "url": "https://stonestorm.gg/assets/chat-B1TIpFVv.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn0xph1dp49d-dz\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "8635735b98239399f598e2a3e9dc8138b0cdf4174927e995f8efd4a79b58b191",
@@ -49820,11 +49849,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ChestParts-CoLyb98c.js": {
       "url": "https://stonestorm.gg/assets/ChestParts-CoLyb98c.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph16jwys-180\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "11eceb3b46e359d731a09d666a624b7fd3a396fc24c5806dfbd6a344242ad99f",
@@ -49835,11 +49865,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CityAmbience-BYkLxXeU.js": {
       "url": "https://stonestorm.gg/assets/CityAmbience-BYkLxXeU.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn0xph16jwys-3gc\"",
       "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
       "sha256": "84eac11a76d3e0c63267525252daa1337c242d88a1188ab765aca67241896415",
@@ -49876,11 +49907,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/index-CGaSmBwc.js": {
       "url": "https://stonestorm.gg/assets/index-CGaSmBwc.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn6glj70kwlc-34rq\"",
       "lastModified": "Sat, 28 Nov 2026 01:39:26 GMT",
       "sha256": "fa00610a87a1a57238c440eece319ac9a5ef88cde48ba751d03ace85e2a54bae",
@@ -51383,7 +51415,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/account.en-86hZNyH5.js": {
       "url": "https://stonestorm.gg/assets/account.en-86hZNyH5.js",
@@ -94151,7 +94184,7 @@
     },
     "https://stonestorm.gg/assets/AudioPanel-HoiYUBSy.js": {
       "url": "https://stonestorm.gg/assets/AudioPanel-HoiYUBSy.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn6gle53gq9s-29k\"",
       "lastModified": "Sat, 28 Nov 2026 01:39:26 GMT",
       "sha256": "d8bbf621dba7da49f6a9ec2974cd88587e94b4d2c66b900e925022e86dcebb38",
@@ -94180,11 +94213,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/backdrops-ur4-4wvk.js": {
       "url": "https://stonestorm.gg/assets/backdrops-ur4-4wvk.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn6glhcv30u8-dw\"",
       "lastModified": "Sat, 28 Nov 2026 01:39:26 GMT",
       "sha256": "a528d8f259cd761a5bacc82ceb785e8f01b1874dd97f279d25a959cb2ba5961e",
@@ -94194,7 +94228,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/bg-DjW1IO8s.js": {
       "url": "https://stonestorm.gg/assets/bg-DjW1IO8s.js",
@@ -94211,7 +94246,7 @@
     },
     "https://stonestorm.gg/assets/boot-B-EEAAQK.js": {
       "url": "https://stonestorm.gg/assets/boot-B-EEAAQK.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn6glhcv30u8-ts\"",
       "lastModified": "Sat, 28 Nov 2026 01:39:26 GMT",
       "sha256": "5d5b6dcb1c4da30fc146e7b9126123731311442ee516357509be23ac3bf1ed51",
@@ -94228,7 +94263,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": false
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/index-BfjxBmUo.js": {
       "url": "https://stonestorm.gg/assets/index-BfjxBmUo.js",
@@ -96639,7 +96675,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/game-center-BRo4Uh9P.js": {
@@ -96655,7 +96691,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/GameApp-B0xc9IA9.css": {
@@ -96668,7 +96704,7 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "official": [],
       "unchanged": true
     },
@@ -97009,7 +97045,7 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "unchanged": true
     },
     "https://stonestorm.gg/assets/index-CG80-Cx5.js": {
@@ -97671,7 +97707,7 @@
     },
     "https://stonestorm.gg/assets/CaptainPanel-D7L1PPmo.js": {
       "url": "https://stonestorm.gg/assets/CaptainPanel-D7L1PPmo.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-2ex\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "aefc14d4b2eccf58c43b26bc68ff41bf555e187ab569550dc61347c3b562bbfd",
@@ -97703,11 +97739,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/challenge-store-L4K3jNCJ.js": {
       "url": "https://stonestorm.gg/assets/challenge-store-L4K3jNCJ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-8f\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "6a7e423a88c2622f89881911f7ff37b3c2760612eb7fc5e93eab08845e38e66c",
@@ -97717,11 +97754,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/char-view-BXeTVKdQ.js": {
       "url": "https://stonestorm.gg/assets/char-view-BXeTVKdQ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af6a3a22o-14a\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "e26feddee78de1c9e73b9e5c601201cf7902ea93836455226260c39202ada5d5",
@@ -97755,11 +97793,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CharacterPage-CDpkYr11.js": {
       "url": "https://stonestorm.gg/assets/CharacterPage-CDpkYr11.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-pvz\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "7d2c4162caaab55520af93c4e58090b205f379913562207879098d01c97b63d9",
@@ -97842,11 +97881,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/BestiaryPanel-CBXQBd6-.js": {
       "url": "https://stonestorm.gg/assets/BestiaryPanel-CBXQBd6-.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-13h\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "87ba421fb201ab0325f8e0384430e02c87efe13d2c6f143c8b18fa068a91dfcd",
@@ -97874,11 +97914,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CharacterSelectPage-DEoTcqKi.js": {
       "url": "https://stonestorm.gg/assets/CharacterSelectPage-DEoTcqKi.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-3am\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "ca2750d4676282b8f8f1fc8bf45e18e7480c3eeae5cc77301381f35bb91cd10c",
@@ -97906,11 +97947,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/chat-BP4tQ2lJ.js": {
       "url": "https://stonestorm.gg/assets/chat-BP4tQ2lJ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-du\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "f18e558309fc219098c9af044e2f77ca045c78bbffb638ed533dc1d602c0fea1",
@@ -97921,11 +97963,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ChestParts-BKQlB_uh.js": {
       "url": "https://stonestorm.gg/assets/ChestParts-BKQlB_uh.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-17q\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "e4c742b423c6111c55d962a045dd4230d7069618ea962e73b86fbf7175459e8d",
@@ -97936,11 +97979,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CityAmbience-DSQO--6T.js": {
       "url": "https://stonestorm.gg/assets/CityAmbience-DSQO--6T.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-3fp\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "1120576234b3891e4a8f8e2273eb614275cb33fd430da68dc96e021b8f9ebe77",
@@ -97977,11 +98021,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ambience.worker-COloZCDL.js": {
       "url": "https://stonestorm.gg/assets/ambience.worker-COloZCDL.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af5d0j474-2lx\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "b5354afeefe93e2dd5f3784001d98b90b4078acda0efb9870a210e93f9e8fb05",
@@ -97989,11 +98034,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/class-hint-Ccljq-AK.js": {
       "url": "https://stonestorm.gg/assets/class-hint-Ccljq-AK.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-2s\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "f5fa9f31a54fab8c27a7d1ea1673b4de8263dbb9f6d46d68b96d30d3fec25071",
@@ -98003,11 +98049,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/clock-CTQooozv.js": {
       "url": "https://stonestorm.gg/assets/clock-CTQooozv.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-e6\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "736ac924cb91120d17065d97d76ba692ba63e3803c295baae958648945093e41",
@@ -98018,11 +98065,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CoinBuy-MkmQ7F9J.js": {
       "url": "https://stonestorm.gg/assets/CoinBuy-MkmQ7F9J.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-n8\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "039f36b6cfcf11346bddcf305f48084b8b2c640fb92c36f511d5ce10f3559ab1",
@@ -98034,11 +98082,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CommunityRewards-COknEpi6.js": {
       "url": "https://stonestorm.gg/assets/CommunityRewards-COknEpi6.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-xd\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "c189d33ca879beb1e7cc18a26dc8e382fe968273256e07f26b05faa342d31b35",
@@ -98067,11 +98116,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ContributionLine-DNGQjbsp.js": {
       "url": "https://stonestorm.gg/assets/ContributionLine-DNGQjbsp.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-125\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "e43fc64b508ad89e099ddf3fe98c84f8dbdc768ab5c67244e4104da611927ea3",
@@ -98082,7 +98132,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/ContributionLine-DxLGpUUQ.css": {
       "url": "https://stonestorm.gg/assets/ContributionLine-DxLGpUUQ.css",
@@ -98094,12 +98145,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "official": []
     },
     "https://stonestorm.gg/assets/Countdown-C-4pWjiJ.js": {
       "url": "https://stonestorm.gg/assets/Countdown-C-4pWjiJ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-2d5\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "13c472b2c5da8b85940cb75a5cb565eca3f513feff6720eedf91ccc518cfbf51",
@@ -98112,11 +98163,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/cover-D-uVi9nX.js": {
       "url": "https://stonestorm.gg/assets/cover-D-uVi9nX.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-f0\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "334a0e9c1ce3d006878ef54183a223329239e2ffb4ce654612bff71aa008787f",
@@ -98126,11 +98178,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CreateCharacterPage-CX5DoywJ.js": {
       "url": "https://stonestorm.gg/assets/CreateCharacterPage-CX5DoywJ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-65m\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "50b2e2b7e9c6807ac4d0c426225f3541d92b71dc5f851a727a6a285f472b3a05",
@@ -98165,11 +98218,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/creator-api-2exUGKAQ.js": {
       "url": "https://stonestorm.gg/assets/creator-api-2exUGKAQ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-nl\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "6e4d0b794a68d41cbc16fda68b8279f867d0152ab4259b037fc72d0b0c5edf03",
@@ -98180,11 +98234,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/creator-apply--jgqt1YV.js": {
       "url": "https://stonestorm.gg/assets/creator-apply--jgqt1YV.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-gs\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "933412ce2343af0f5b124c93a8e70556c2afe7b7ffa4917d6c8af2c57a92055c",
@@ -98192,11 +98247,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CreatorPage-BzV-HXoB.js": {
       "url": "https://stonestorm.gg/assets/CreatorPage-BzV-HXoB.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-3jy\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "89f99984561d737097dd6cac71c482ae16f0676b30a150c1bf3f456b8c9f8082",
@@ -98236,7 +98292,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CreatorPage-DIMgdWN7.css": {
       "url": "https://stonestorm.gg/assets/CreatorPage-DIMgdWN7.css",
@@ -98248,12 +98305,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "official": []
     },
     "https://stonestorm.gg/assets/creators-DNGmelrF.js": {
       "url": "https://stonestorm.gg/assets/creators-DNGmelrF.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-2m\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "22b42d111a7c1a76bf026764b93b20e40a3cc6787d99016b0fd2cc2a421c2af5",
@@ -98261,11 +98318,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/CupTab-mKLeLvBT.js": {
       "url": "https://stonestorm.gg/assets/CupTab-mKLeLvBT.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-z7\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "7136cc3fbae62e1e26b9dac8dee2745a8edf0daf4750e2811ede0010439ef9f1",
@@ -98294,11 +98352,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/DefenceCapNote-BAhTpCWf.js": {
       "url": "https://stonestorm.gg/assets/DefenceCapNote-BAhTpCWf.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-dw\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "2051a419be432c316b56501841c70eb55e254edb2ec35a60d182a29e24a71aaf",
@@ -98309,11 +98368,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/discord-CRPk2jlN.js": {
       "url": "https://stonestorm.gg/assets/discord-CRPk2jlN.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-8z\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "227d4e90aae584557bbfce3c4c7fdd7b5771881f7c6d0d7ad51fd31c2d7235d3",
@@ -98323,11 +98383,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/discord-model-DEZoVJss.js": {
       "url": "https://stonestorm.gg/assets/discord-model-DEZoVJss.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af6qmnj0g-el\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "212435bab0f7ee68dc15cba7398aaa50993b7855a4b7ff3700bb42f0773c5d49",
@@ -98335,11 +98396,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/Dropdown-CcmzRYdf.js": {
       "url": "https://stonestorm.gg/assets/Dropdown-CcmzRYdf.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-1kr\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "051d6e5a551ada65a0c3c97df033cb07316243e4d1c4d6b56393a8c87b23ca69",
@@ -98350,11 +98412,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/drops-DzG0xeO7.js": {
       "url": "https://stonestorm.gg/assets/drops-DzG0xeO7.js",
-      "status": 200,
+      "status": "cached",
       "etag": "W/\"dn7af1opjcow-n7\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "ab10c93e8eab585a76859cec11e5f6e316bbeb789ea801c43d391de833cc01d7",
@@ -98362,11 +98425,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/DungeonTips-DbUEIBbk.js": {
       "url": "https://stonestorm.gg/assets/DungeonTips-DbUEIBbk.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-3wp\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "6f1509503283c364dc889d3568290cdc556af75de61d9973e3d03f5616aa0556",
@@ -98384,11 +98448,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/endgame-B2QRNvVC.js": {
       "url": "https://stonestorm.gg/assets/endgame-B2QRNvVC.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af6qmnj0g-10f\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "4bb7ff8f42ff56feb5adbc9bf1db49148227372a6377ef6f2a583c8e917b9373",
@@ -98400,7 +98465,8 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/endgame-fYCZQy5s.css": {
       "url": "https://stonestorm.gg/assets/endgame-fYCZQy5s.css",
@@ -98412,12 +98478,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true,
+      "observedThisCheck": false,
       "official": []
     },
     "https://stonestorm.gg/assets/engine-D2fZQzW4.css": {
       "url": "https://stonestorm.gg/assets/engine-D2fZQzW4.css",
-      "status": 200,
+      "status": 304,
       "etag": "\"dn7af6qmnj0g-g1\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "505fc484da6abc4dc48348e8584079126512d1787e61436740cc823a0c26d760",
@@ -98426,11 +98492,12 @@
       "kind": "public-client",
       "language": null,
       "observedThisCheck": true,
-      "official": []
+      "official": [],
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/engine-Dm6YrJVL.js": {
       "url": "https://stonestorm.gg/assets/engine-Dm6YrJVL.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af6qmnj0g-ec4\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "ec9a051b8f6a57a16b051beaf74472d10d3445d68afa28aa14f99a65d960b6dd",
@@ -98447,11 +98514,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/index-CH8-24NP.js": {
       "url": "https://stonestorm.gg/assets/index-CH8-24NP.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af7npegw0-7mv\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "b0a93de5ba1dfc68b7661d26c929716c28ddf20f0646dc34f0b5e1f1c58a9de0",
@@ -98467,11 +98535,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/EventsPanel-BzcFcK70.js": {
       "url": "https://stonestorm.gg/assets/EventsPanel-BzcFcK70.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-5fw\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "793d55a12103ef8783a7725e53e3cf9f7c04e78e4cca50ba1708cbfd8a774d37",
@@ -98541,11 +98610,12 @@
       ],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/EvolutionMoment-Dy7rPAXT.js": {
       "url": "https://stonestorm.gg/assets/EvolutionMoment-Dy7rPAXT.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dn7af2lsaakg-1n2\"",
       "lastModified": "Sun, 29 Nov 2026 01:01:44 GMT",
       "sha256": "595ae77287019699c661847bc851125bea2708a672c39a5c893109788f56c5c6",
@@ -98570,6 +98640,855 @@
         "https://stonestorm.gg/assets/sinks-store-DzpG8jNY.js",
         "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
         "https://stonestorm.gg/assets/use-media-HIIdmpN3.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true,
+      "unchanged": true
+    },
+    "https://stonestorm.gg/assets/BrandMark-C-cSivWM.js": {
+      "url": "https://stonestorm.gg/assets/BrandMark-C-cSivWM.js",
+      "status": 200,
+      "etag": "\"dn7afv47dcyy-3l7\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "1a050834809d2294b88a76ae2d1c6c75c5b148032c05985ffe53f075a5578cd3",
+      "bytes": 15227,
+      "references": [
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/bridge-BwitQXGk.js": {
+      "url": "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+      "status": 200,
+      "etag": "\"dn7afv4eik9a-1aw\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "310b7bd512f57d7439a791b1ea27d8634ca5dc4630b541340f69833dfb06b8ab",
+      "bytes": 4200,
+      "references": [
+        "https://stonestorm.gg/assets/ConsentDialog-DKpXMnhx.js",
+        "https://stonestorm.gg/assets/Modal-mdPmYzXH.js",
+        "https://stonestorm.gg/assets/audio-switch-xXzuJB_b.css",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/consent-Bk2vwiSZ.css",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/index-nDY5J_dl.css",
+        "https://stonestorm.gg/assets/tags-DKga7Dd5.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/class-hint-BIPhL8pP.js": {
+      "url": "https://stonestorm.gg/assets/class-hint-BIPhL8pP.js",
+      "status": 200,
+      "etag": "W/\"dn0xph1dp49d-2s\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "c0a532afbc88cc8fdea9fcbbdc06a242eb500f22e1a2881415168e6b3c2e2104",
+      "bytes": 100,
+      "references": [
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/clock-CsAiWwTy.js": {
+      "url": "https://stonestorm.gg/assets/clock-CsAiWwTy.js",
+      "status": 200,
+      "etag": "W/\"dn0xph1dp49d-e6\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "0a25409c671ecc2cc6329c0bcef65046cd6b6870a5d6fdfa876669fc3308d3a6",
+      "bytes": 510,
+      "references": [
+        "https://stonestorm.gg/assets/codes-model-Dgd5Bxwf.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/codes-model-_uYWdh64.js": {
+      "url": "https://stonestorm.gg/assets/codes-model-_uYWdh64.js",
+      "status": 200,
+      "etag": "\"dn7afv4eik9a-14f\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "e985c20212fecb20d72ca3848c1bbaa45f5a3a007601f1fca15f1ea90bbb566b",
+      "bytes": 3717,
+      "references": [
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/CoinBuy-CPFG0Ogc.js": {
+      "url": "https://stonestorm.gg/assets/CoinBuy-CPFG0Ogc.js",
+      "status": 200,
+      "etag": "\"dn0xph16jwys-n9\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "1e34d8ef3ed736c2b7d5d274bcde50561f9623d764a89a77ef592c15dbb53264",
+      "bytes": 1782,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/shopdaily-CM7g2Rao.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/ComingSoonPage-CYJIJQRT.js": {
+      "url": "https://stonestorm.gg/assets/ComingSoonPage-CYJIJQRT.js",
+      "status": 200,
+      "etag": "\"dn7afv47yskt-3hf\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "23dc3213d42e4169ffa57f528b4e73adeb5017270279685b50d280d9c378848f",
+      "bytes": 16872,
+      "references": [
+        "https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
+        "https://stonestorm.gg/assets/BrandMark-C-cSivWM.js",
+        "https://stonestorm.gg/assets/CreatorApplyInGame-CLf4B8ny.js",
+        "https://stonestorm.gg/assets/CreatorApplyInGame-Dim7-bGp.css",
+        "https://stonestorm.gg/assets/CreatorSection-Ci4N6DK8.js",
+        "https://stonestorm.gg/assets/LoopVideo-Cvo12qUL.css",
+        "https://stonestorm.gg/assets/LoopVideo-D8ObWE92.js",
+        "https://stonestorm.gg/assets/Nudges-NT-gAz-_.css",
+        "https://stonestorm.gg/assets/Nudges-Nmij9b2L.js",
+        "https://stonestorm.gg/assets/StickyCta-DA5h0ebz.js",
+        "https://stonestorm.gg/assets/StickyCta-aZ_A0Wer.css",
+        "https://stonestorm.gg/assets/StoreBadges-CGO4v_ek.js",
+        "https://stonestorm.gg/assets/Trans-BmR1O1QD.js",
+        "https://stonestorm.gg/assets/backdrops-ur4-4wvk.js",
+        "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+        "https://stonestorm.gg/assets/codes-model-_uYWdh64.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/consent-Bk2vwiSZ.css",
+        "https://stonestorm.gg/assets/constants-De0gJKRt.js",
+        "https://stonestorm.gg/assets/creator-hub-Cj3isMZq.js",
+        "https://stonestorm.gg/assets/discord-DCoVKkhV.js",
+        "https://stonestorm.gg/assets/discord-g182C_2S.js",
+        "https://stonestorm.gg/assets/docs-DmaeUGH1.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/index-nDY5J_dl.css",
+        "https://stonestorm.gg/assets/landing-discord-K7jsdU37.css",
+        "https://stonestorm.gg/assets/page-state-B0I4GR-F.js",
+        "https://stonestorm.gg/assets/prelaunch-DpgoR8AH.js",
+        "https://stonestorm.gg/assets/shared-BUjqxF-_.js",
+        "https://stonestorm.gg/assets/signup-state-CZQfO_b1.js",
+        "https://stonestorm.gg/assets/signup-state-VwF1d5hn.css",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/turnstile-fh_v-h3t.js",
+        "https://stonestorm.gg/assets/use-guest-start-tdMX9apu.js",
+        "https://stonestorm.gg/assets/use-media-P0me0FNY.js",
+        "https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/ConsentDialog-DKpXMnhx.js": {
+      "url": "https://stonestorm.gg/assets/ConsentDialog-DKpXMnhx.js",
+      "status": 200,
+      "etag": "\"dn7afv47yskt-nr\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "800ac560062279c3969e63a52cdda11d634bca88d8dc4cc6bad2e371fcc4cb8b",
+      "bytes": 2664,
+      "references": [
+        "https://stonestorm.gg/assets/Modal-mdPmYzXH.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/ContributionLine-s5u905Ia.js": {
+      "url": "https://stonestorm.gg/assets/ContributionLine-s5u905Ia.js",
+      "status": 200,
+      "etag": "\"dn0xph16jwys-127\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "913a3ed9a0f50a030d9722b11b4148e65ca72f85768c6b801194ef21423d75b1",
+      "bytes": 3110,
+      "references": [
+        "https://stonestorm.gg/assets/codes-model-Dgd5Bxwf.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/controls-size-omoDEqfg.js": {
+      "url": "https://stonestorm.gg/assets/controls-size-omoDEqfg.js",
+      "status": 200,
+      "etag": "\"dn7afv4eik9a-6w6\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "74453756421a9c9f94bd25d657e6db09aca96fdd05f26830da82cff1340e131e",
+      "bytes": 28267,
+      "references": [
+        "https://stonestorm.gg/assets/HelpEntry-BVy_cIJN.js",
+        "https://stonestorm.gg/assets/Ltr-Zb1cDf_U.js",
+        "https://stonestorm.gg/assets/Modal-mdPmYzXH.js",
+        "https://stonestorm.gg/assets/VerifyReward-CH-lBgrN.js",
+        "https://stonestorm.gg/assets/help-CJFbeLcu.js",
+        "https://stonestorm.gg/assets/help-FILSXgn-.css",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/index-nDY5J_dl.css",
+        "https://stonestorm.gg/assets/support-uDbyJI2-.js",
+        "https://stonestorm.gg/assets/use-media-P0me0FNY.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/CopyButton-CI3yXShR.js": {
+      "url": "https://stonestorm.gg/assets/CopyButton-CI3yXShR.js",
+      "status": 200,
+      "etag": "\"dn7afv47yskt-e5\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "e0d81a3d31ab222a1a515a5637cb075e285e6c7b4859b28b1949ea5e3f14cb1f",
+      "bytes": 1089,
+      "references": [
+        "https://stonestorm.gg/assets/copy-text--TWXtSYc.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/cover-D1F7aojm.js": {
+      "url": "https://stonestorm.gg/assets/cover-D1F7aojm.js",
+      "status": 200,
+      "etag": "W/\"dn0xph1eajv9-f0\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "fc490e6771179eb32eb87de0e4dbe516c02e626b6626bd320e5895403b8767ff",
+      "bytes": 540,
+      "references": [
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/creator-api-VC1CeY2U.js": {
+      "url": "https://stonestorm.gg/assets/creator-api-VC1CeY2U.js",
+      "status": 200,
+      "etag": "W/\"dn0xph1eajv9-nl\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "8d21f0d487927f3676779709ec767597ba3d0e8d8066a7058574452bc1f6353a",
+      "bytes": 849,
+      "references": [
+        "https://stonestorm.gg/assets/creator-apply--jgqt1YV.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/CreatorApplyInGame-CLf4B8ny.js": {
+      "url": "https://stonestorm.gg/assets/CreatorApplyInGame-CLf4B8ny.js",
+      "status": 200,
+      "etag": "W/\"dn7afv47yskt-eg\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "9e56dfaf476e1ebe06dbc4998e66460ff20f4ddf31868b365f5defc39d8faba5",
+      "bytes": 520,
+      "references": [
+        "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/CreatorSection-Ci4N6DK8.js": {
+      "url": "https://stonestorm.gg/assets/CreatorSection-Ci4N6DK8.js",
+      "status": 200,
+      "etag": "\"dn7afv47yskt-ip\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "42b8220a8359478ed80fe910c1d798ff365a3939f1f2b5011dcc8be227ea2295",
+      "bytes": 1562,
+      "references": [
+        "https://stonestorm.gg/assets/BrandMark-C-cSivWM.js",
+        "https://stonestorm.gg/assets/CreatorApplyInGame-CLf4B8ny.js",
+        "https://stonestorm.gg/assets/LoopVideo-D8ObWE92.js",
+        "https://stonestorm.gg/assets/StickyCta-DA5h0ebz.js",
+        "https://stonestorm.gg/assets/StoreBadges-CGO4v_ek.js",
+        "https://stonestorm.gg/assets/Trans-BmR1O1QD.js",
+        "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+        "https://stonestorm.gg/assets/codes-model-_uYWdh64.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/constants-De0gJKRt.js",
+        "https://stonestorm.gg/assets/creator-hub-Cj3isMZq.js",
+        "https://stonestorm.gg/assets/discord-DCoVKkhV.js",
+        "https://stonestorm.gg/assets/discord-g182C_2S.js",
+        "https://stonestorm.gg/assets/docs-DmaeUGH1.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/page-state-B0I4GR-F.js",
+        "https://stonestorm.gg/assets/prelaunch-DpgoR8AH.js",
+        "https://stonestorm.gg/assets/shared-BUjqxF-_.js",
+        "https://stonestorm.gg/assets/signup-state-CZQfO_b1.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/turnstile-fh_v-h3t.js",
+        "https://stonestorm.gg/assets/use-guest-start-tdMX9apu.js",
+        "https://stonestorm.gg/assets/use-media-P0me0FNY.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/CreatorsPage-wnOGmIXa.js": {
+      "url": "https://stonestorm.gg/assets/CreatorsPage-wnOGmIXa.js",
+      "status": 200,
+      "etag": "\"dn7afv47yskt-u2\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "748dab61ea785f19afebeb9bdcc295244e0960c3fb057988a407bb7ea28e0627",
+      "bytes": 3746,
+      "references": [
+        "https://stonestorm.gg/assets/CreatorApplyInGame-CLf4B8ny.js",
+        "https://stonestorm.gg/assets/backdrops-ur4-4wvk.js",
+        "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/presence-ScPFuEGD.js",
+        "https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/CupTab-DeOlFHZK.js": {
+      "url": "https://stonestorm.gg/assets/CupTab-DeOlFHZK.js",
+      "status": 200,
+      "etag": "\"dn0xph16jwys-zl\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "15b8bacc9dc41438b551ac26ba8eeef621c58c1c53b6f4584b1401ff7d8eb7cd",
+      "bytes": 3022,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/HeroSwitchMenu-oAJ3ZodR.js",
+        "https://stonestorm.gg/assets/Ltr-BlIPplpl.js",
+        "https://stonestorm.gg/assets/Modal-CMz2s4li.js",
+        "https://stonestorm.gg/assets/PhoneDock-Dp0f68ns.js",
+        "https://stonestorm.gg/assets/SinkParts-DclPm5Xc.js",
+        "https://stonestorm.gg/assets/bridge-DjRGjeT7.js",
+        "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js",
+        "https://stonestorm.gg/assets/codes-model-Dgd5Bxwf.js",
+        "https://stonestorm.gg/assets/consent-B0q8d778.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/drops-window-Cpx9M7o7.js",
+        "https://stonestorm.gg/assets/idempotent-runner-D4vcYJB1.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/notify-store-BRzyove5.js",
+        "https://stonestorm.gg/assets/prices-5KvZ8H-C.js",
+        "https://stonestorm.gg/assets/sinks-store-B7Z8TvNn.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/use-media-BcEbvhCP.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/DefenceCapNote-D87CqqGK.js": {
+      "url": "https://stonestorm.gg/assets/DefenceCapNote-D87CqqGK.js",
+      "status": 200,
+      "etag": "\"dn0xph16jwys-dx\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "4de7e1e049c437163554e0c258c8fc7d385e01dd71d7d5936515073610756e26",
+      "bytes": 1080,
+      "references": [
+        "https://stonestorm.gg/assets/ItemTipBody-c7QjzuLy.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/depth-D6eEq1-g.js": {
+      "url": "https://stonestorm.gg/assets/depth-D6eEq1-g.js",
+      "status": 200,
+      "etag": "\"dn7afv4f3zv5-c3\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "2ad82a8ecacba9610e9a19c89250748b47a6803c19f17da21cf8d6a8c3f1a288",
+      "bytes": 1262,
+      "references": [
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/discord-9CHdrNop.js": {
+      "url": "https://stonestorm.gg/assets/discord-9CHdrNop.js",
+      "status": 200,
+      "etag": "W/\"dn0xph1fhf31-94\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "3fc6fbf2de1c0d922717c5b52483ece108de8e112f4c0b37e2ee9484032f3e56",
+      "bytes": 328,
+      "references": [
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/discord-g182C_2S.js": {
+      "url": "https://stonestorm.gg/assets/discord-g182C_2S.js",
+      "status": 200,
+      "etag": "W/\"dn7afv4f3zv5-i8\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "4e33633446a78695b6c1cc68710db2839f86e1fb47da34375d4db83cb3427d8c",
+      "bytes": 656,
+      "references": [
+        "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/page-state-B0I4GR-F.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/discord-join-Df03q4El.js": {
+      "url": "https://stonestorm.gg/assets/discord-join-Df03q4El.js",
+      "status": 200,
+      "etag": "W/\"dn7afv4f3zv5-hn\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "7b87de9e88d9ef318f4f549140ca171aa0f3766b08e0be60aaa73ac01b9767b7",
+      "bytes": 635,
+      "references": [
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js": {
+      "url": "https://stonestorm.gg/assets/DiscordPage-S7LZ9GZg.js",
+      "status": 200,
+      "etag": "\"dn7afv47yskt-1et\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "08a8c9e9dba7b95948dfb3f98cd156aa7935b8018c8c97564c6fa7f4cd45493b",
+      "bytes": 5290,
+      "references": [
+        "https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=16322733",
+        "https://stonestorm.gg/assets/bridge-BwitQXGk.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/discord-g182C_2S.js",
+        "https://stonestorm.gg/assets/discord-join-Df03q4El.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js",
+        "https://stonestorm.gg/assets/page-state-B0I4GR-F.js",
+        "https://stonestorm.gg/assets/presence-ScPFuEGD.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
+        "https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
+        "https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
+        "https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/Dropdown-Byn9UCzF.js": {
+      "url": "https://stonestorm.gg/assets/Dropdown-Byn9UCzF.js",
+      "status": 200,
+      "etag": "\"dn0xph175cko-1ko\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "9c37ca599b6ab310abf34b42d0fb2a3f3b71e420d3d81029d0aed8dc375fdadd",
+      "bytes": 5220,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/drops-window-Cmxl00iN.js": {
+      "url": "https://stonestorm.gg/assets/drops-window-Cmxl00iN.js",
+      "status": 200,
+      "etag": "\"dn7afv4f3zv5-lx\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "6ae39d7129ce08ab90f4aed2a71899038b11055616c6e60fd672a83ee83b1b31",
+      "bytes": 1590,
+      "references": [
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/DungeonTips-B-Rfybs-.js": {
+      "url": "https://stonestorm.gg/assets/DungeonTips-B-Rfybs-.js",
+      "status": 200,
+      "etag": "\"dn0xph175cko-3wm\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "6075ca9141710729d9f3321a439eb10aa8b564b011a0ea8f7e754a0858a55da7",
+      "bytes": 14545,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/HeroSwitchMenu-oAJ3ZodR.js",
+        "https://stonestorm.gg/assets/constants-De0gJKRt.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/monster-harcero-7YBcMfJ6.js",
+        "https://stonestorm.gg/assets/patron-limits-CoTKj3RZ.js",
+        "https://stonestorm.gg/assets/portya-model-8CgdCH6H.js",
+        "https://stonestorm.gg/assets/preload-qg4Unl3Q.js",
+        "https://stonestorm.gg/assets/use-media-BcEbvhCP.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/endgame-CdHc1e9K.js": {
+      "url": "https://stonestorm.gg/assets/endgame-CdHc1e9K.js",
+      "status": 200,
+      "etag": "\"dn0xph1g2uow-10o\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "8dc04482c41eb3c1cf8150057ef64328bce2170f49c6fc3998bfecfbfa4d066e",
+      "bytes": 3728,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/HeroSwitchMenu-oAJ3ZodR.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/engine-Dfq3kYPY.js": {
+      "url": "https://stonestorm.gg/assets/engine-Dfq3kYPY.js",
+      "status": 200,
+      "etag": "\"dn0xph1g2uow-ec7\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "75721064fbaa63159ea45774e2a25b8deb7e2d5e168c4256d9ed23e3efc58266",
+      "bytes": 61671,
+      "references": [
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/index-DUXP6NSi.css",
+        "https://stonestorm.gg/assets/index-OGGla1LD.js",
+        "https://stonestorm.gg/assets/kit-DFeTfgN5.js",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/power-DmY-adZa.js",
+        "https://stonestorm.gg/assets/profiles-Cz6TyghW.js",
+        "https://stonestorm.gg/assets/rarity-BA0JR_hw.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/index-OGGla1LD.js": {
+      "url": "https://stonestorm.gg/assets/index-OGGla1LD.js",
+      "status": 200,
+      "etag": "\"dn0xph1h9pwo-7mq\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "9ab5eb1eefb28c3ee46847237bd83a0ad42ae9c97946b6ab0f39bbb431c18059",
+      "bytes": 44723,
+      "references": [
+        "https://stonestorm.gg/assets/engine-Dfq3kYPY.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/kit-DFeTfgN5.js",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/power-DmY-adZa.js",
+        "https://stonestorm.gg/assets/profiles-Cz6TyghW.js",
+        "https://stonestorm.gg/assets/rarity-BA0JR_hw.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/events-JvSRZ7uG.js": {
+      "url": "https://stonestorm.gg/assets/events-JvSRZ7uG.js",
+      "status": 200,
+      "etag": "W/\"dn7afv4f3zv5-g3\"",
+      "lastModified": "Sun, 29 Nov 2026 01:02:48 GMT",
+      "sha256": "72e95b86b869809411d8dae19c79d6b44878dabd3d99a8742f3cf324f672a96d",
+      "bytes": 579,
+      "references": [
+        "https://stonestorm.gg/assets/index-CGaSmBwc.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/EvolutionMoment-C-n9VYtI.js": {
+      "url": "https://stonestorm.gg/assets/EvolutionMoment-C-n9VYtI.js",
+      "status": 200,
+      "etag": "\"dn0xph175cko-1n1\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "a3fa92c665cb30d2bb9bc0c7b8b75dfb750a173945253a8c8635773d4c2375d2",
+      "bytes": 5428,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/HeroSwitchMenu-oAJ3ZodR.js",
+        "https://stonestorm.gg/assets/Ltr-BlIPplpl.js",
+        "https://stonestorm.gg/assets/Modal-CMz2s4li.js",
+        "https://stonestorm.gg/assets/PetParts-mYVcaJEw.js",
+        "https://stonestorm.gg/assets/bridge-DjRGjeT7.js",
+        "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js",
+        "https://stonestorm.gg/assets/codes-model-Dgd5Bxwf.js",
+        "https://stonestorm.gg/assets/consent-B0q8d778.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/drops-window-Cpx9M7o7.js",
+        "https://stonestorm.gg/assets/idempotent-runner-D4vcYJB1.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/notify-store-BRzyove5.js",
+        "https://stonestorm.gg/assets/prices-5KvZ8H-C.js",
+        "https://stonestorm.gg/assets/sinks-store-B7Z8TvNn.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/use-media-BcEbvhCP.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/fight-runner-Bk8c9Zs3.js": {
+      "url": "https://stonestorm.gg/assets/fight-runner-Bk8c9Zs3.js",
+      "status": 200,
+      "etag": "\"dn9md0gnbl2t-v7\"",
+      "lastModified": "Tue, 01 Dec 2026 18:48:37 GMT",
+      "sha256": "7997ef1d7636c0788b34b670641222eeb0e056d07d5b4db4ac48b60c90847855",
+      "bytes": 2536,
+      "references": [
+        "https://stonestorm.gg/assets/hero-art-DYcrzbvn.js",
+        "https://stonestorm.gg/assets/index-BfjxBmUo.js",
+        "https://stonestorm.gg/assets/luxe-model-D5JElg3H.js",
+        "https://stonestorm.gg/assets/preload-CWvMr3pE.js",
+        "https://stonestorm.gg/assets/server-unseen-7GgXZdII.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/fight-runner-BT1xwqV5.js": {
+      "url": "https://stonestorm.gg/assets/fight-runner-BT1xwqV5.js",
+      "status": 200,
+      "etag": "\"dn0xph1g2uow-uz\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "8f2c4220a994d58ab2a8fb6026b8d302da0463f734632aea0a2d82067a0ba272",
+      "bytes": 2535,
+      "references": [
+        "https://stonestorm.gg/assets/hero-art-Dz3B5X90.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/luxe-model-D5JElg3H.js",
+        "https://stonestorm.gg/assets/preload-qg4Unl3Q.js",
+        "https://stonestorm.gg/assets/server-unseen-D0HkC-E2.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/FightScene-C773jULL.js": {
+      "url": "https://stonestorm.gg/assets/FightScene-C773jULL.js",
+      "status": 200,
+      "etag": "\"dn9md0ghd903-l5t\"",
+      "lastModified": "Tue, 01 Dec 2026 18:48:37 GMT",
+      "sha256": "36940d01a95c3764bf06bb35ec68b961ce0a93fb59f447c82781c84bdcb1931d",
+      "bytes": 86503,
+      "references": [
+        "https://stonestorm.gg/assets/AmbientFx-DQREQDBN.js",
+        "https://stonestorm.gg/assets/GameApp-B0xc9IA9.css",
+        "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
+        "https://stonestorm.gg/assets/LevelUpOverlay-0kBQT478.js",
+        "https://stonestorm.gg/assets/Loot-Y_M6aAwb.js",
+        "https://stonestorm.gg/assets/Ltr-Boh_j73u.js",
+        "https://stonestorm.gg/assets/Modal-DrGSHnsK.js",
+        "https://stonestorm.gg/assets/PetParts-DvZpHWzG.js",
+        "https://stonestorm.gg/assets/PortraitCard-_1MPTAyY.js",
+        "https://stonestorm.gg/assets/audio-switch-xXzuJB_b.css",
+        "https://stonestorm.gg/assets/boss-live-kit-BqjE9hTV.js",
+        "https://stonestorm.gg/assets/boss-live-kit-BtnhSLIH.css",
+        "https://stonestorm.gg/assets/bridge-DwYjeddQ.js",
+        "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js",
+        "https://stonestorm.gg/assets/codes-model-C4h1cYNH.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/consent-Bk2vwiSZ.css",
+        "https://stonestorm.gg/assets/controls-size-DSuhY8qX.js",
+        "https://stonestorm.gg/assets/cover-D-uVi9nX.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/drops-window-Dppv25h6.js",
+        "https://stonestorm.gg/assets/hooks-ErESHAG5.js",
+        "https://stonestorm.gg/assets/idempotent-runner-DGEteAqE.js",
+        "https://stonestorm.gg/assets/index-3tfIW-F9.css",
+        "https://stonestorm.gg/assets/index-BfjxBmUo.js",
+        "https://stonestorm.gg/assets/landing-discord-K7jsdU37.css",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/notify-store-Cw150tuO.js",
+        "https://stonestorm.gg/assets/power-CuhJwYgn.js",
+        "https://stonestorm.gg/assets/preload-CWvMr3pE.js",
+        "https://stonestorm.gg/assets/prices-CTlrEtrR.js",
+        "https://stonestorm.gg/assets/profiles-Bkj0ow60.js",
+        "https://stonestorm.gg/assets/rarity-BA0JR_hw.js",
+        "https://stonestorm.gg/assets/rating-prompt-BaJCYIpS.js",
+        "https://stonestorm.gg/assets/react-hooks-CaS5hTgQ.js",
+        "https://stonestorm.gg/assets/sinks-store-DzpG8jNY.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/types-DsG7hzID.js",
+        "https://stonestorm.gg/assets/use-animation-end-CPxjfp8B.js",
+        "https://stonestorm.gg/assets/use-media-HIIdmpN3.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/boss-live-kit-BqjE9hTV.js": {
+      "url": "https://stonestorm.gg/assets/boss-live-kit-BqjE9hTV.js",
+      "status": 200,
+      "etag": "\"dn9md0gm4pv2-2yk\"",
+      "lastModified": "Tue, 01 Dec 2026 18:48:37 GMT",
+      "sha256": "b89ff053dc903a18c0782052fcb676775e28a0d3a9b04c9fc8318abedabf7a39",
+      "bytes": 9542,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-BDcH8_52.js",
+        "https://stonestorm.gg/assets/Ltr-Boh_j73u.js",
+        "https://stonestorm.gg/assets/Modal-DrGSHnsK.js",
+        "https://stonestorm.gg/assets/bridge-DwYjeddQ.js",
+        "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js",
+        "https://stonestorm.gg/assets/codes-model-C4h1cYNH.js",
+        "https://stonestorm.gg/assets/consent-BLxNUb6h.js",
+        "https://stonestorm.gg/assets/controls-size-DSuhY8qX.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/drops-window-Dppv25h6.js",
+        "https://stonestorm.gg/assets/idempotent-runner-DGEteAqE.js",
+        "https://stonestorm.gg/assets/index-BfjxBmUo.js",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/notify-store-Cw150tuO.js",
+        "https://stonestorm.gg/assets/prices-CTlrEtrR.js",
+        "https://stonestorm.gg/assets/react-hooks-CaS5hTgQ.js",
+        "https://stonestorm.gg/assets/sinks-store-DzpG8jNY.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/types-DsG7hzID.js",
+        "https://stonestorm.gg/assets/use-media-HIIdmpN3.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/boss-live-kit-BtnhSLIH.css": {
+      "url": "https://stonestorm.gg/assets/boss-live-kit-BtnhSLIH.css",
+      "status": 200,
+      "etag": "\"dn9mcacmgb28-ty\"",
+      "lastModified": "Tue, 01 Dec 2026 18:47:32 GMT",
+      "sha256": "f123e62b0d5683d5a2cbc8ac4548e713cfe605a9799e5c48e42060976c6678b5",
+      "bytes": 3432,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true,
+      "official": []
+    },
+    "https://stonestorm.gg/assets/FightScene-CIRvqJQH.js": {
+      "url": "https://stonestorm.gg/assets/FightScene-CIRvqJQH.js",
+      "status": 200,
+      "etag": "\"dn0xph175cko-l30\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "bb9522eea89a2f825f05e5581b60d57303fffbc90804fd69f61140d53004478d",
+      "bytes": 86127,
+      "references": [
+        "https://stonestorm.gg/assets/AmbientFx-DC-KiVap.js",
+        "https://stonestorm.gg/assets/GameApp-D3kUiqH5.css",
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/HeroSwitchMenu-oAJ3ZodR.js",
+        "https://stonestorm.gg/assets/LevelUpOverlay-BDBF4VLS.js",
+        "https://stonestorm.gg/assets/Loot-Vg721I20.js",
+        "https://stonestorm.gg/assets/Ltr-BlIPplpl.js",
+        "https://stonestorm.gg/assets/Modal-CMz2s4li.js",
+        "https://stonestorm.gg/assets/PetParts-mYVcaJEw.js",
+        "https://stonestorm.gg/assets/PortraitCard-0XbyZkmG.js",
+        "https://stonestorm.gg/assets/audio-switch-xXzuJB_b.css",
+        "https://stonestorm.gg/assets/boss-live-kit-BtnhSLIH.css",
+        "https://stonestorm.gg/assets/boss-live-kit-IcFz0byD.js",
+        "https://stonestorm.gg/assets/bridge-DjRGjeT7.js",
+        "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js",
+        "https://stonestorm.gg/assets/codes-model-Dgd5Bxwf.js",
+        "https://stonestorm.gg/assets/consent-B0q8d778.js",
+        "https://stonestorm.gg/assets/consent-BM99f_pM.css",
+        "https://stonestorm.gg/assets/cover-D1F7aojm.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/drops-window-Cpx9M7o7.js",
+        "https://stonestorm.gg/assets/hooks-BPIn33Ui.js",
+        "https://stonestorm.gg/assets/idempotent-runner-D4vcYJB1.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/index-DUXP6NSi.css",
+        "https://stonestorm.gg/assets/landing-discord-K7jsdU37.css",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/notify-store-BRzyove5.js",
+        "https://stonestorm.gg/assets/power-DmY-adZa.js",
+        "https://stonestorm.gg/assets/preload-qg4Unl3Q.js",
+        "https://stonestorm.gg/assets/prices-5KvZ8H-C.js",
+        "https://stonestorm.gg/assets/profiles-Cz6TyghW.js",
+        "https://stonestorm.gg/assets/rarity-BA0JR_hw.js",
+        "https://stonestorm.gg/assets/rating-prompt-BHSIyK3N.js",
+        "https://stonestorm.gg/assets/react-hooks-CaS5hTgQ.js",
+        "https://stonestorm.gg/assets/sinks-store-B7Z8TvNn.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/types-DsG7hzID.js",
+        "https://stonestorm.gg/assets/use-animation-end-DmnJMD9J.js",
+        "https://stonestorm.gg/assets/use-media-BcEbvhCP.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/boss-live-kit-IcFz0byD.js": {
+      "url": "https://stonestorm.gg/assets/boss-live-kit-IcFz0byD.js",
+      "status": 200,
+      "etag": "\"dn0xph1ci91m-2yi\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "a2e35b6d613620b6c4865adfe44d418dbdc44be06804646520af36f02ee0edee",
+      "bytes": 9543,
+      "references": [
+        "https://stonestorm.gg/assets/GameApp-WZMxvmsu.js",
+        "https://stonestorm.gg/assets/HeroSwitchMenu-oAJ3ZodR.js",
+        "https://stonestorm.gg/assets/Ltr-BlIPplpl.js",
+        "https://stonestorm.gg/assets/Modal-CMz2s4li.js",
+        "https://stonestorm.gg/assets/bridge-DjRGjeT7.js",
+        "https://stonestorm.gg/assets/city-hotspots-DCnARpd3.js",
+        "https://stonestorm.gg/assets/codes-model-Dgd5Bxwf.js",
+        "https://stonestorm.gg/assets/consent-B0q8d778.js",
+        "https://stonestorm.gg/assets/discord-sources-Wqs1eF9F.js",
+        "https://stonestorm.gg/assets/drops-window-Cpx9M7o7.js",
+        "https://stonestorm.gg/assets/idempotent-runner-D4vcYJB1.js",
+        "https://stonestorm.gg/assets/index-CWqsJPho.js",
+        "https://stonestorm.gg/assets/motion-DNbpD337.js",
+        "https://stonestorm.gg/assets/notify-store-BRzyove5.js",
+        "https://stonestorm.gg/assets/prices-5KvZ8H-C.js",
+        "https://stonestorm.gg/assets/react-hooks-CaS5hTgQ.js",
+        "https://stonestorm.gg/assets/sinks-store-B7Z8TvNn.js",
+        "https://stonestorm.gg/assets/social-icons-CC4u1foV.js",
+        "https://stonestorm.gg/assets/types-DsG7hzID.js",
+        "https://stonestorm.gg/assets/use-media-BcEbvhCP.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/flags-D5c9Zmt-.js": {
+      "url": "https://stonestorm.gg/assets/flags-D5c9Zmt-.js",
+      "status": 200,
+      "etag": "W/\"dn9md0gnbl2t-47\"",
+      "lastModified": "Tue, 01 Dec 2026 18:48:37 GMT",
+      "sha256": "a49b5d1c7543ef88c78b4a0afb19f02fe6c384a1aac7be0cbf6a8b67e67ffd1a",
+      "bytes": 151,
+      "references": [
+        "https://stonestorm.gg/assets/index-BfjxBmUo.js"
+      ],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/flags-DqU5pTs2.js": {
+      "url": "https://stonestorm.gg/assets/flags-DqU5pTs2.js",
+      "status": 200,
+      "etag": "W/\"dn0xph1g2uow-47\"",
+      "lastModified": "Sat, 21 Nov 2026 13:48:06 GMT",
+      "sha256": "305274448ce353253fd9ba74cb0b872a0d945800d2975852989435b6ba9df522",
+      "bytes": 151,
+      "references": [
+        "https://stonestorm.gg/assets/index-CWqsJPho.js"
       ],
       "kind": "public-client",
       "language": null,
