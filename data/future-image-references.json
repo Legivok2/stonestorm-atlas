@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-12-04T07:58:08.448Z",
+  "checkedAt": "2026-12-04T20:54:14.791Z",
   "gameVersion": "ed20c1c5ee01",
   "images": [
     {
@@ -19246,7 +19246,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
-          "sha256": "073703025abb0df2ffacf24a5b4a11269828156f58d5e307829e6625538e0e41",
+          "sha256": "3bda941c5f8c2305a3df2f18e303f969abff548f2bc2d0ae229bd96438260484",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
@@ -19260,7 +19260,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/landing/hero/landing_key_v2-1920.webp?v=9e49f5ee",
-          "sha256": "073703025abb0df2ffacf24a5b4a11269828156f58d5e307829e6625538e0e41",
+          "sha256": "3bda941c5f8c2305a3df2f18e303f969abff548f2bc2d0ae229bd96438260484",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
@@ -19274,7 +19274,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/landing/hero/landing_key_v2_mobile-1080.webp?v=9e49f5ee",
-          "sha256": "073703025abb0df2ffacf24a5b4a11269828156f58d5e307829e6625538e0e41",
+          "sha256": "3bda941c5f8c2305a3df2f18e303f969abff548f2bc2d0ae229bd96438260484",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
@@ -19286,14 +19286,42 @@
       "url": "https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/index-Cx9UsQrP.js",
+          "url": "https://stonestorm.gg/assets/index-D_xdjBjw.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
-          "sha256": "5703c95930f763a398677e4b2d3e19f974bd63d037877b3b1b035f75edecbf75",
+          "sha256": "cd37a1a25133050d829d83903703add64828129065d63f1651c0c3358c849a55",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
       "observationIds": [
         "df5e8c107bcf58f594f0621cd6caaa801fde9cecd6a78fc5ff6f4f1f31859b91"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/ComingSoonPage-CaCtXDPF.js",
+          "path": "reference: https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
+          "sha256": "1a619341ded20182c5b3eb397cb58e687ddcfd3b5867fb7471a393c564cdf5a2",
+          "gameVersion": "ed20c1c5ee01"
+        }
+      ],
+      "observationIds": [
+        "1f9094f442a97b9a5ea992883e57ae556b43b8e7eb931c12f15891b009b79d97"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/ComingSoonPage-CaCtXDPF.js",
+          "path": "reference: https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
+          "sha256": "1a619341ded20182c5b3eb397cb58e687ddcfd3b5867fb7471a393c564cdf5a2",
+          "gameVersion": "ed20c1c5ee01"
+        }
+      ],
+      "observationIds": [
+        "9328797404df829054ba2f6e90f7f9be7db3658085eb0c3c1f86d5e6067bc1e7"
       ]
     },
     {
@@ -35296,34 +35324,6 @@
       ],
       "observationIds": [
         "f8de31ed0f94867c41bd4c1c9f43dff5dc902c53ce8ee35e4204b50b5cfcc3e9"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/ComingSoonPage-D2TJz4Bx.js",
-          "path": "reference: https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
-          "sha256": "c9a23854d067ba583684809524ba6930a569be94e6c39c9d76cb0c6f7fac20b4",
-          "gameVersion": "ed20c1c5ee01"
-        }
-      ],
-      "observationIds": [
-        "1f9094f442a97b9a5ea992883e57ae556b43b8e7eb931c12f15891b009b79d97"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/ComingSoonPage-D2TJz4Bx.js",
-          "path": "reference: https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
-          "sha256": "c9a23854d067ba583684809524ba6930a569be94e6c39c9d76cb0c6f7fac20b4",
-          "gameVersion": "ed20c1c5ee01"
-        }
-      ],
-      "observationIds": [
-        "9328797404df829054ba2f6e90f7f9be7db3658085eb0c3c1f86d5e6067bc1e7"
       ]
     },
     {
