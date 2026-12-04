@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-12-03T07:30:40.647Z",
+  "checkedAt": "2026-12-04T07:58:08.448Z",
   "gameVersion": "ed20c1c5ee01",
   "images": [
     {
@@ -19246,7 +19246,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
-          "sha256": "d4a346e638a8b8be222bbedea26c38b2f0f91b2c352c83169957635517f0a426",
+          "sha256": "073703025abb0df2ffacf24a5b4a11269828156f58d5e307829e6625538e0e41",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
@@ -19260,7 +19260,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/landing/hero/landing_key_v2-1920.webp?v=9e49f5ee",
-          "sha256": "d4a346e638a8b8be222bbedea26c38b2f0f91b2c352c83169957635517f0a426",
+          "sha256": "073703025abb0df2ffacf24a5b4a11269828156f58d5e307829e6625538e0e41",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
@@ -19274,7 +19274,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/landing/hero/landing_key_v2_mobile-1080.webp?v=9e49f5ee",
-          "sha256": "d4a346e638a8b8be222bbedea26c38b2f0f91b2c352c83169957635517f0a426",
+          "sha256": "073703025abb0df2ffacf24a5b4a11269828156f58d5e307829e6625538e0e41",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
@@ -19286,9 +19286,9 @@
       "url": "https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/index-q3PSwG4V.js",
+          "url": "https://stonestorm.gg/assets/index-Cx9UsQrP.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
-          "sha256": "5dd72a5b3146103ac52a03c756b86ea0acd26da9b3ece820178dd41bf2a7afd9",
+          "sha256": "5703c95930f763a398677e4b2d3e19f974bd63d037877b3b1b035f75edecbf75",
           "gameVersion": "ed20c1c5ee01"
         }
       ],
