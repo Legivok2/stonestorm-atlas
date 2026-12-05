@@ -1408,6 +1408,25 @@
       "sourcePath": "/spine/sets/m7",
       "sourceHash": "e56a489fbe767fba81ac68b3c0ceaf2f369f2b428d1c18920461bfbf7157e488",
       "important": true
+    },
+    {
+      "id": "38bfe62c4d494607ede789b3a400844e0b41765cd0094e23cad042b21179aa80",
+      "observationId": "48b21de61bca4453716ade35d967b0b647eaa7b7810d8dd81e3323d011db12ae",
+      "revision": 2,
+      "kind": "activated-flag",
+      "category": "features",
+      "nameHu": "Funkciókapcsoló",
+      "key": "frostSeals",
+      "at": "2026-12-05T07:52:37.534Z",
+      "gameVersion": "ed20c1c5ee01",
+      "before": false,
+      "after": true,
+      "beforeStatus": "prepared",
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/features/frostSeals",
+      "sourceHash": "ce8241ced18452e57f0accebca97b47f0889d0009ec5bb669d8756a630dff2bb",
+      "important": true
     }
   ],
   "delivered": []
