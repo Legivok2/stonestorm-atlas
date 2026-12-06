@@ -1427,6 +1427,25 @@
       "sourcePath": "/features/frostSeals",
       "sourceHash": "ce8241ced18452e57f0accebca97b47f0889d0009ec5bb669d8756a630dff2bb",
       "important": true
+    },
+    {
+      "id": "dcfb1bba731b4ddfeea286599f4e49c5771b06f86c6a773418f0c3f1661f7d49",
+      "observationId": "fd5710958affe0a713f2dfe8545992ec2325c0f136b914316ac555cb4e822a61",
+      "revision": 2,
+      "kind": "activated-flag",
+      "category": "features",
+      "nameHu": "Funkciókapcsoló",
+      "key": "advent",
+      "at": "2026-12-06T07:39:42.542Z",
+      "gameVersion": "ed20c1c5ee01",
+      "before": false,
+      "after": true,
+      "beforeStatus": "prepared",
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/features/advent",
+      "sourceHash": "9bcb36133f041679c59362c61b3f5976966647e2365a88284eed2e3bc8c71447",
+      "important": true
     }
   ],
   "delivered": []
