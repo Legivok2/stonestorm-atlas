@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-12-10T22:52:36.699Z",
+  "checkedAt": "2026-12-11T15:13:04.866Z",
   "gameVersion": "bb6c5dc3f6bb",
   "images": [
     {
@@ -19246,7 +19246,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
-          "sha256": "5569fa8393af679187e5c76b39a993c8019ea25a9ba8d59c703945b118752111",
+          "sha256": "6cec391d162d9f7e056b649a8b7f4c4a08861b256d2b11e83f50bee95812142d",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19260,7 +19260,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/landing/hero/landing_key_v2-1920.webp?v=9e49f5ee",
-          "sha256": "5569fa8393af679187e5c76b39a993c8019ea25a9ba8d59c703945b118752111",
+          "sha256": "6cec391d162d9f7e056b649a8b7f4c4a08861b256d2b11e83f50bee95812142d",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19274,7 +19274,7 @@
         {
           "url": "https://stonestorm.gg/",
           "path": "reference: https://stonestorm.gg/landing/hero/landing_key_v2_mobile-1080.webp?v=9e49f5ee",
-          "sha256": "5569fa8393af679187e5c76b39a993c8019ea25a9ba8d59c703945b118752111",
+          "sha256": "6cec391d162d9f7e056b649a8b7f4c4a08861b256d2b11e83f50bee95812142d",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19286,9 +19286,9 @@
       "url": "https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/GameApp-DKjrU34e.js",
+          "url": "https://stonestorm.gg/assets/GameApp-B1yKfkmf.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-640.webp?v=bef45ae3",
-          "sha256": "c9cfa926febb63a6900d77f21ed4c1abaa31c46e076866464a9bdc4e7be86c18",
+          "sha256": "37522fb806760ed7d50a3d0a0975b7efb7d10fe78930f739772e2569dd27ce86",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19300,9 +19300,9 @@
       "url": "https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/ComingSoonPage-DI7eN7ft.js",
+          "url": "https://stonestorm.gg/assets/ComingSoonPage-C5peLVuj.js",
           "path": "reference: https://stonestorm.gg/art/ui/nyang_pile-128.webp?v=b1860c50",
-          "sha256": "45ff1c04a47c12cb543fd9344d0044f801fddf243194d5fc369abf158cda0b03",
+          "sha256": "29c28eca0559731a70a8f2a67eaddf44fa4417df4bf3d46d895c73fcc61382f7",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19314,9 +19314,9 @@
       "url": "https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/ComingSoonPage-DI7eN7ft.js",
+          "url": "https://stonestorm.gg/assets/ComingSoonPage-C5peLVuj.js",
           "path": "reference: https://stonestorm.gg/landing/mounts/lidercparipa_cut-487.webp?v=d9f5e441",
-          "sha256": "45ff1c04a47c12cb543fd9344d0044f801fddf243194d5fc369abf158cda0b03",
+          "sha256": "29c28eca0559731a70a8f2a67eaddf44fa4417df4bf3d46d895c73fcc61382f7",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19328,9 +19328,9 @@
       "url": "https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/GameApp-DKjrU34e.js",
+          "url": "https://stonestorm.gg/assets/GameApp-B1yKfkmf.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
-          "sha256": "c9cfa926febb63a6900d77f21ed4c1abaa31c46e076866464a9bdc4e7be86c18",
+          "sha256": "37522fb806760ed7d50a3d0a0975b7efb7d10fe78930f739772e2569dd27ce86",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19342,9 +19342,9 @@
       "url": "https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/DiscordPage-DC5Fhs48.js",
+          "url": "https://stonestorm.gg/assets/DiscordPage-ChmvgOgr.js",
           "path": "reference: https://stonestorm.gg/landing/demo/blacksmith-240.webp?v=8d26c789",
-          "sha256": "0d09956399da193abdbe2de8100d9c6d71604457a1d07f259ff03828c15a07f5",
+          "sha256": "ea864c061cd22c4c2249d1b3c9768f289ee2aa6873ed74d162754bc5e228a94d",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19356,9 +19356,9 @@
       "url": "https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/DiscordPage-DC5Fhs48.js",
+          "url": "https://stonestorm.gg/assets/DiscordPage-ChmvgOgr.js",
           "path": "reference: https://stonestorm.gg/landing/demo/int_forge-720.webp?v=8d26c789",
-          "sha256": "0d09956399da193abdbe2de8100d9c6d71604457a1d07f259ff03828c15a07f5",
+          "sha256": "ea864c061cd22c4c2249d1b3c9768f289ee2aa6873ed74d162754bc5e228a94d",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -19370,9 +19370,9 @@
       "url": "https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/GameApp-DKjrU34e.js",
+          "url": "https://stonestorm.gg/assets/GameApp-B1yKfkmf.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-1024.webp?v=bef45ae3",
-          "sha256": "c9cfa926febb63a6900d77f21ed4c1abaa31c46e076866464a9bdc4e7be86c18",
+          "sha256": "37522fb806760ed7d50a3d0a0975b7efb7d10fe78930f739772e2569dd27ce86",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35386,9 +35386,9 @@
       "url": "https://stonestorm.gg/assets/apple/ar.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/ar.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35400,9 +35400,9 @@
       "url": "https://stonestorm.gg/assets/apple/bg.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/bg.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35414,9 +35414,9 @@
       "url": "https://stonestorm.gg/assets/apple/cs.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/cs.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35428,9 +35428,9 @@
       "url": "https://stonestorm.gg/assets/apple/da.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/da.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35442,9 +35442,9 @@
       "url": "https://stonestorm.gg/assets/apple/de.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/de.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35456,9 +35456,9 @@
       "url": "https://stonestorm.gg/assets/apple/el.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/el.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35470,9 +35470,9 @@
       "url": "https://stonestorm.gg/assets/apple/en.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/en.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35484,9 +35484,9 @@
       "url": "https://stonestorm.gg/assets/apple/es.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/es.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35498,9 +35498,9 @@
       "url": "https://stonestorm.gg/assets/apple/et.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/et.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35512,9 +35512,9 @@
       "url": "https://stonestorm.gg/assets/apple/fi.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/fi.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35526,9 +35526,9 @@
       "url": "https://stonestorm.gg/assets/apple/fr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/fr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35540,9 +35540,9 @@
       "url": "https://stonestorm.gg/assets/apple/hr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/hr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35554,9 +35554,9 @@
       "url": "https://stonestorm.gg/assets/apple/hu.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/hu.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35568,9 +35568,9 @@
       "url": "https://stonestorm.gg/assets/apple/it.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/it.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35582,9 +35582,9 @@
       "url": "https://stonestorm.gg/assets/apple/lt.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/lt.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35596,9 +35596,9 @@
       "url": "https://stonestorm.gg/assets/apple/nb.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/nb.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35610,9 +35610,9 @@
       "url": "https://stonestorm.gg/assets/apple/nl.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/nl.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35624,9 +35624,9 @@
       "url": "https://stonestorm.gg/assets/apple/pl.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/pl.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35638,9 +35638,9 @@
       "url": "https://stonestorm.gg/assets/apple/preorder/en.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/preorder/en.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35652,9 +35652,9 @@
       "url": "https://stonestorm.gg/assets/apple/pt-BR.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/pt-BR.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35666,9 +35666,9 @@
       "url": "https://stonestorm.gg/assets/apple/pt.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/pt.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35680,9 +35680,9 @@
       "url": "https://stonestorm.gg/assets/apple/ro.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/ro.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35694,9 +35694,9 @@
       "url": "https://stonestorm.gg/assets/apple/ru.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/ru.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35708,9 +35708,9 @@
       "url": "https://stonestorm.gg/assets/apple/sk.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/sk.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35722,9 +35722,9 @@
       "url": "https://stonestorm.gg/assets/apple/sl.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/sl.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35736,9 +35736,9 @@
       "url": "https://stonestorm.gg/assets/apple/sv.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/sv.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35750,9 +35750,9 @@
       "url": "https://stonestorm.gg/assets/apple/tr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/tr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35764,9 +35764,9 @@
       "url": "https://stonestorm.gg/assets/apple/uk.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/apple/uk.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35778,9 +35778,9 @@
       "url": "https://stonestorm.gg/assets/google/ar.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/ar.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35792,9 +35792,9 @@
       "url": "https://stonestorm.gg/assets/google/bg.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/bg.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35806,9 +35806,9 @@
       "url": "https://stonestorm.gg/assets/google/cs.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/cs.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35820,9 +35820,9 @@
       "url": "https://stonestorm.gg/assets/google/da.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/da.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35834,9 +35834,9 @@
       "url": "https://stonestorm.gg/assets/google/de.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/de.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35848,9 +35848,9 @@
       "url": "https://stonestorm.gg/assets/google/el.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/el.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35862,9 +35862,9 @@
       "url": "https://stonestorm.gg/assets/google/en.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/en.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35876,9 +35876,9 @@
       "url": "https://stonestorm.gg/assets/google/es.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/es.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35890,9 +35890,9 @@
       "url": "https://stonestorm.gg/assets/google/et.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/et.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35904,9 +35904,9 @@
       "url": "https://stonestorm.gg/assets/google/fi.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/fi.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35918,9 +35918,9 @@
       "url": "https://stonestorm.gg/assets/google/fr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/fr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35932,9 +35932,9 @@
       "url": "https://stonestorm.gg/assets/google/hr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/hr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35946,9 +35946,9 @@
       "url": "https://stonestorm.gg/assets/google/hu.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/hu.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35960,9 +35960,9 @@
       "url": "https://stonestorm.gg/assets/google/it.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/it.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35974,9 +35974,9 @@
       "url": "https://stonestorm.gg/assets/google/lt.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/lt.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -35988,9 +35988,9 @@
       "url": "https://stonestorm.gg/assets/google/mk.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/mk.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36002,9 +36002,9 @@
       "url": "https://stonestorm.gg/assets/google/nb.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/nb.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36016,9 +36016,9 @@
       "url": "https://stonestorm.gg/assets/google/nl.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/nl.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36030,9 +36030,9 @@
       "url": "https://stonestorm.gg/assets/google/pl.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/pl.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36044,9 +36044,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/bg.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/bg.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36058,9 +36058,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/cs.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/cs.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36072,9 +36072,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/da.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/da.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36086,9 +36086,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/de.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/de.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36100,9 +36100,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/el.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/el.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36114,9 +36114,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/en.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/en.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36128,9 +36128,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/es.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/es.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36142,9 +36142,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/et.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/et.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36156,9 +36156,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/fi.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/fi.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36170,9 +36170,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/fr.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/fr.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36184,9 +36184,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/hr.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/hr.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36198,9 +36198,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/hu.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/hu.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36212,9 +36212,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/it.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/it.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36226,9 +36226,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/lt.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/lt.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36240,9 +36240,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/nb.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/nb.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36254,9 +36254,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/nl.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/nl.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36268,9 +36268,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/pl.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/pl.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36282,9 +36282,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/pt-BR.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/pt-BR.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36296,9 +36296,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/pt.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/pt.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36310,9 +36310,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/ro.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/ro.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36324,9 +36324,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/ru.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/ru.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36338,9 +36338,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/sk.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/sk.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36352,9 +36352,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/sl.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/sl.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36366,9 +36366,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/sr.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/sr.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36380,9 +36380,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/sv.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/sv.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36394,9 +36394,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/tr.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/tr.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36408,9 +36408,9 @@
       "url": "https://stonestorm.gg/assets/google/prereg/uk.png",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/prereg/uk.png",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36422,9 +36422,9 @@
       "url": "https://stonestorm.gg/assets/google/pt-BR.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/pt-BR.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36436,9 +36436,9 @@
       "url": "https://stonestorm.gg/assets/google/pt.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/pt.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36450,9 +36450,9 @@
       "url": "https://stonestorm.gg/assets/google/ro.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/ro.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36464,9 +36464,9 @@
       "url": "https://stonestorm.gg/assets/google/ru.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/ru.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36478,9 +36478,9 @@
       "url": "https://stonestorm.gg/assets/google/sk.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/sk.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36492,9 +36492,9 @@
       "url": "https://stonestorm.gg/assets/google/sl.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/sl.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36506,9 +36506,9 @@
       "url": "https://stonestorm.gg/assets/google/sq.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/sq.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36520,9 +36520,9 @@
       "url": "https://stonestorm.gg/assets/google/sr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/sr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36534,9 +36534,9 @@
       "url": "https://stonestorm.gg/assets/google/sv.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/sv.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36548,9 +36548,9 @@
       "url": "https://stonestorm.gg/assets/google/tr.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/tr.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36562,9 +36562,9 @@
       "url": "https://stonestorm.gg/assets/google/uk.svg",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/codes-model-BW50Rdiw.js",
+          "url": "https://stonestorm.gg/assets/codes-model-BdX8Icxr.js",
           "path": "reference: https://stonestorm.gg/assets/google/uk.svg",
-          "sha256": "08afdda296e096d69fcfd28ee740ef6b62fd0e78fbbf2b313b97be4ea760a2ee",
+          "sha256": "0b63ee9f44dce94efab3352c77e20c3f5fd443a3213d6060ce366f7766899b37",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36576,9 +36576,9 @@
       "url": "https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=19c06d60",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/DiscordPage-DC5Fhs48.js",
+          "url": "https://stonestorm.gg/assets/DiscordPage-ChmvgOgr.js",
           "path": "reference: https://stonestorm.gg/art/uikit/medallion_frame-128.webp?v=19c06d60",
-          "sha256": "0d09956399da193abdbe2de8100d9c6d71604457a1d07f259ff03828c15a07f5",
+          "sha256": "ea864c061cd22c4c2249d1b3c9768f289ee2aa6873ed74d162754bc5e228a94d",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
