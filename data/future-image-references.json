@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-12-12T09:39:38.014Z",
+  "checkedAt": "2026-12-13T04:32:09.047Z",
   "gameVersion": "bb6c5dc3f6bb",
   "images": [
     {
@@ -19244,9 +19244,9 @@
       "url": "https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
       "sources": [
         {
-          "url": "https://stonestorm.gg/",
+          "url": "https://stonestorm.gg/assets/FullscreenHelp-QSuXI7_b.js",
           "path": "reference: https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
-          "sha256": "6cec391d162d9f7e056b649a8b7f4c4a08861b256d2b11e83f50bee95812142d",
+          "sha256": "a6d875eafbb358e91a641ee25862e2d7062fa9e73dd84ff8ecd98bb92a845c51",
           "gameVersion": "bb6c5dc3f6bb"
         }
       ],
@@ -36584,6 +36584,20 @@
       ],
       "observationIds": [
         "1e3ab481a164aae0c3bbb6f8be686e8f5adf3dc5770947a0d34ad38e117c4893"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/art/city/blacksmith.webp?v=0795ab2d",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/ForgeModal-DjklZERz.js",
+          "path": "reference: https://stonestorm.gg/art/city/blacksmith.webp?v=0795ab2d",
+          "sha256": "7375e8cf6b3c3fe62a8fd61f3aafd2ca394e88573ed7ea8d352c4c2dd847d585",
+          "gameVersion": "bb6c5dc3f6bb"
+        }
+      ],
+      "observationIds": [
+        "0664c0c8c14a8d9c3e2d46093b5bca73d204c0823e13573bf890f100c2080016"
       ]
     },
     {
