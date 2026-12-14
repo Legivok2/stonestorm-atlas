@@ -1446,6 +1446,4934 @@
       "sourcePath": "/features/advent",
       "sourceHash": "9bcb36133f041679c59362c61b3f5976966647e2365a88284eed2e3bc8c71447",
       "important": true
+    },
+    {
+      "id": "ddced91d3f088e029046c394346a5b5fc53e30b7f189e0bb430f63a2b7279203",
+      "observationId": "156e30599d24d24b8493f1127b33eeb107480a29f3445065f5bc727b92c10589",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "maps",
+      "nameHu": "M8 pálya",
+      "key": "m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "m8",
+        "index": 8,
+        "minLevel": 71,
+        "maxLevel": 80,
+        "spots": [
+          {
+            "id": "m8_bamboo_grove",
+            "mobId": "m8_bamboo_spirit",
+            "mobIds": [
+              "m8_bamboo_spirit",
+              "m8_firefly_lamp"
+            ],
+            "materialId": "mat_m8_bamboo_knot",
+            "opensAt": 71
+          },
+          {
+            "id": "m8_lantern_path",
+            "mobId": "m8_lantern_spirit",
+            "mobIds": [
+              "m8_lantern_spirit",
+              "m8_straw_doll"
+            ],
+            "materialId": "mat_m8_lantern_paper",
+            "opensAt": 72
+          },
+          {
+            "id": "m8_goblin_glade",
+            "mobId": "m8_broom_goblin",
+            "mobIds": [
+              "m8_broom_goblin",
+              "m8_mist_tiger"
+            ],
+            "materialId": "mat_m8_goblin_horn",
+            "opensAt": 74
+          },
+          {
+            "id": "m8_fox_hill",
+            "mobId": "m8_false_fox",
+            "mobIds": [
+              "m8_false_fox",
+              "m8_mound_wisp",
+              "m8_stone_guardian"
+            ],
+            "materialId": "mat_m8_fox_tail",
+            "opensAt": 76
+          },
+          {
+            "id": "m8_moon_well",
+            "mobId": "m8_totem_pole",
+            "mobIds": [
+              "m8_totem_pole",
+              "m8_rain_bride",
+              "m8_face_thief"
+            ],
+            "materialId": "mat_m8_moon_water",
+            "opensAt": 78
+          }
+        ],
+        "stones": [
+          {
+            "id": "stone_m8_1",
+            "level": 71,
+            "waves": [
+              "m8_bamboo_spirit",
+              "m8_firefly_lamp",
+              "m8_lantern_spirit"
+            ],
+            "strength": 2.415
+          },
+          {
+            "id": "stone_m8_2",
+            "level": 74,
+            "waves": [
+              "m8_lantern_spirit",
+              "m8_straw_doll",
+              "m8_broom_goblin"
+            ],
+            "strength": 2.53
+          },
+          {
+            "id": "stone_m8_3",
+            "level": 76,
+            "waves": [
+              "m8_false_fox",
+              "m8_mist_tiger",
+              "m8_stone_guardian"
+            ],
+            "strength": 2.76
+          },
+          {
+            "id": "stone_m8_4",
+            "level": 78,
+            "waves": [
+              "m8_mound_wisp",
+              "m8_totem_pole",
+              "m8_rain_bride"
+            ],
+            "strength": 2.933
+          }
+        ],
+        "strength": {
+          "run": 2.645,
+          "boss": 3.565,
+          "afk": 1.15
+        },
+        "boss": {
+          "id": "boss_m8",
+          "mobId": "m8_boss"
+        },
+        "spiritWalk": {
+          "windows": [
+            {
+              "from": "19:00",
+              "to": "23:00"
+            }
+          ],
+          "rares": [
+            {
+              "mobId": "m8_rare_gold_lantern",
+              "spots": [
+                "m8_bamboo_grove",
+                "m8_lantern_path",
+                "m8_goblin_glade"
+              ],
+              "chance": 0.02
+            },
+            {
+              "mobId": "m8_rare_moon_fox",
+              "spots": [
+                "m8_bamboo_grove",
+                "m8_lantern_path",
+                "m8_goblin_glade",
+                "m8_fox_hill"
+              ],
+              "chance": 0.02
+            },
+            {
+              "mobId": "m8_rare_old_goblin",
+              "spots": [
+                "m8_bamboo_grove",
+                "m8_lantern_path",
+                "m8_goblin_glade",
+                "m8_fox_hill",
+                "m8_moon_well"
+              ],
+              "chance": 0.02
+            }
+          ],
+          "materials": 3,
+          "lootMult": 3
+        },
+        "slayers": [
+          "vsUndead",
+          "vsAnimal"
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/maps/7",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "cf1ee96789bc3f4fcab5ced6535d0af00e5d313c025156c516da824294038141",
+      "observationId": "16523c265c9068252f9844f12c8c69ff3b487b78e5df1eb7f62babf2b6b798b6",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "maps",
+      "nameHu": "M9 pálya",
+      "key": "m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "m9",
+        "index": 9,
+        "minLevel": 81,
+        "maxLevel": 90,
+        "spots": [
+          {
+            "id": "m9_floating_steps",
+            "mobId": "m9_stormling",
+            "mobIds": [
+              "m9_stormling",
+              "m9_wind_statue"
+            ],
+            "materialId": "mat_m9_cloud_stone",
+            "opensAt": 81
+          },
+          {
+            "id": "m9_thunder_temple",
+            "mobId": "m9_spark_cat",
+            "mobIds": [
+              "m9_spark_cat",
+              "m9_thunder_monk",
+              "m9_sky_eye"
+            ],
+            "materialId": "mat_m9_thunder_bell",
+            "opensAt": 82
+          },
+          {
+            "id": "m9_roc_nests",
+            "mobId": "m9_gale_eagle",
+            "mobIds": [
+              "m9_gale_eagle",
+              "m9_storm_harpy"
+            ],
+            "materialId": "mat_m9_storm_feather",
+            "opensAt": 84
+          },
+          {
+            "id": "m9_cloud_hall",
+            "mobId": "m9_cloud_knight",
+            "mobIds": [
+              "m9_cloud_knight",
+              "m9_cloud_serpent"
+            ],
+            "materialId": "mat_m9_cloud_silk",
+            "opensAt": 86
+          },
+          {
+            "id": "m9_seal_gate",
+            "mobId": "m9_seal_warden",
+            "mobIds": [
+              "m9_seal_warden",
+              "m9_thunder_golem",
+              "m9_star_shade"
+            ],
+            "materialId": "mat_m9_seal_fragment",
+            "opensAt": 88
+          }
+        ],
+        "stones": [
+          {
+            "id": "stone_m9_1",
+            "level": 81,
+            "waves": [
+              "m9_stormling",
+              "m9_wind_statue",
+              "m9_spark_cat"
+            ],
+            "strength": 2.415
+          },
+          {
+            "id": "stone_m9_2",
+            "level": 84,
+            "waves": [
+              "m9_thunder_monk",
+              "m9_sky_eye",
+              "m9_gale_eagle"
+            ],
+            "strength": 2.53
+          },
+          {
+            "id": "stone_m9_3",
+            "level": 86,
+            "waves": [
+              "m9_gale_eagle",
+              "m9_cloud_knight",
+              "m9_storm_harpy"
+            ],
+            "strength": 2.76
+          },
+          {
+            "id": "stone_m9_4",
+            "level": 88,
+            "waves": [
+              "m9_seal_warden",
+              "m9_thunder_golem",
+              "m9_cloud_serpent"
+            ],
+            "strength": 2.933
+          }
+        ],
+        "strength": {
+          "run": 2.645,
+          "boss": 3.565,
+          "afk": 1.15
+        },
+        "boss": {
+          "id": "boss_m9",
+          "mobId": "m9_boss"
+        },
+        "lightningStorm": {
+          "windows": [
+            {
+              "from": "07:30",
+              "to": "08:00"
+            },
+            {
+              "from": "12:30",
+              "to": "13:00"
+            },
+            {
+              "from": "18:00",
+              "to": "18:30"
+            },
+            {
+              "from": "21:00",
+              "to": "21:30"
+            }
+          ],
+          "lootMult": 2
+        },
+        "slayers": [
+          "vsUndead",
+          "vsAnimal"
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/maps/8",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "2d12285bcfb3a5377c3774dcd25f0a214bb86951bce482c05c80ce027ccf4582",
+      "observationId": "0eef2f3b0d2e95725ca25bfaac27fd4f01a02cf0e9c658d9f8f9a1b180072283",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "maps",
+      "nameHu": "M10 pálya",
+      "key": "m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "m10",
+        "index": 10,
+        "minLevel": 91,
+        "maxLevel": 99,
+        "spots": [
+          {
+            "id": "m10_quiet_ring",
+            "mobId": "m10_vortex_hound",
+            "mobIds": [
+              "m10_vortex_hound",
+              "m10_storm_raven"
+            ],
+            "materialId": "mat_m10_calm_dust",
+            "opensAt": 91
+          },
+          {
+            "id": "m10_eyewall",
+            "mobId": "m10_rift_shade",
+            "mobIds": [
+              "m10_rift_shade",
+              "m10_storm_guard"
+            ],
+            "materialId": "mat_m10_vortex_shard",
+            "opensAt": 92
+          },
+          {
+            "id": "m10_stone_sea",
+            "mobId": "m10_stone_eye",
+            "mobIds": [
+              "m10_stone_eye",
+              "m10_seal_hunter",
+              "m10_thunder_tiger"
+            ],
+            "materialId": "mat_m10_floating_stone",
+            "opensAt": 94
+          },
+          {
+            "id": "m10_throne_stairs",
+            "mobId": "m10_court_astrologer",
+            "mobIds": [
+              "m10_court_astrologer",
+              "m10_storm_drummer",
+              "m10_wind_armor"
+            ],
+            "materialId": "mat_m10_guard_crest",
+            "opensAt": 96
+          },
+          {
+            "id": "m10_throne_hall",
+            "mobId": "m10_gold_courtier",
+            "mobIds": [
+              "m10_gold_courtier",
+              "m10_guard_captain"
+            ],
+            "materialId": "mat_m10_crown_dust",
+            "opensAt": 98
+          }
+        ],
+        "stones": [
+          {
+            "id": "stone_m10_1",
+            "level": 91,
+            "waves": [
+              "m10_vortex_hound",
+              "m10_storm_raven",
+              "m10_rift_shade"
+            ],
+            "strength": 2.415
+          },
+          {
+            "id": "stone_m10_2",
+            "level": 94,
+            "waves": [
+              "m10_rift_shade",
+              "m10_storm_guard",
+              "m10_stone_eye"
+            ],
+            "strength": 2.53
+          },
+          {
+            "id": "stone_m10_3",
+            "level": 96,
+            "waves": [
+              "m10_seal_hunter",
+              "m10_thunder_tiger",
+              "m10_court_astrologer"
+            ],
+            "strength": 2.76
+          },
+          {
+            "id": "stone_m10_4",
+            "level": 98,
+            "waves": [
+              "m10_storm_drummer",
+              "m10_wind_armor",
+              "m10_gold_courtier"
+            ],
+            "strength": 2.933
+          }
+        ],
+        "strength": {
+          "run": 2.645,
+          "boss": 3.565,
+          "afk": 1.15
+        },
+        "boss": {
+          "id": "boss_m10",
+          "mobId": "m10_boss"
+        },
+        "stormEye": {
+          "periodHours": 2,
+          "spots": [
+            "m10_quiet_ring",
+            "m10_eyewall",
+            "m10_stone_sea",
+            "m10_throne_stairs",
+            "m10_throne_hall"
+          ],
+          "lootMult": 1.5,
+          "surge": {
+            "windows": [
+              {
+                "from": "07:30",
+                "to": "08:00"
+              },
+              {
+                "from": "12:30",
+                "to": "13:00"
+              },
+              {
+                "from": "18:00",
+                "to": "18:30"
+              },
+              {
+                "from": "21:00",
+                "to": "21:30"
+              }
+            ],
+            "lootMult": 2
+          }
+        },
+        "slayers": [
+          "vsBandit",
+          "vsUndead"
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/maps/9",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "e761c083c225c8f8ac96cff152fcaeb106e1d9352ebeea203c5fbbd5ebe22260",
+      "observationId": "1096bebb3a6689fc5356d004280b74b674a379be9dad4ad2e356855e6f45dcb7",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "bosses",
+      "nameHu": "Bossok",
+      "key": "boss_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "boss_m8",
+        "mobId": "m8_boss",
+        "mapIndex": 8,
+        "recommendedLevel": 80
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/bosses/7",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "252c9d632d16447249824b68de24ba4776b8c400a0aa59ac84cd0532c43afd04",
+      "observationId": "1613cd665edd69f3e1e391e5f11ad516fd295187d6574613e5f19112c3030c7c",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "bosses",
+      "nameHu": "Bossok",
+      "key": "boss_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "boss_m9",
+        "mobId": "m9_boss",
+        "mapIndex": 9,
+        "recommendedLevel": 90
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/bosses/8",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "f77f3d19a02b156a239bfe6cdc6eee87706a9f93aab77980d67444fd969e0b07",
+      "observationId": "b75a09cfa0bc1f581c020abef90c5d5ccde85cd9da6d3071e7c6bde3ec05088c",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "bosses",
+      "nameHu": "Bossok",
+      "key": "boss_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "boss_m10",
+        "mobId": "m10_boss",
+        "mapIndex": 10,
+        "recommendedLevel": 99
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/bosses/9",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "1039a31a5cde894b919e1728871b83af60286291e34b9be81037788f47cb8d72",
+      "observationId": "fe714dc4512ba830afc14c7c3133e662b180a5c81112d068d52c61994c98cc0e",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_warrior_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_warrior_7",
+        "slot": "weapon",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "warrior"
+        ],
+        "values": {
+          "atkMin": 158,
+          "atkMax": 223,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/12",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "cb2cab9ee290fd96f3e7a6f4fadf6b8b95ff7b508d8a03424ae90b6d328bc3e9",
+      "observationId": "fb0b15051c40c6e5cfb934ef95817e1fe86d53f0b6c002cd9eafe838bf89915d",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_warrior_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_warrior_8",
+        "slot": "weapon",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "warrior"
+        ],
+        "values": {
+          "atkMin": 178,
+          "atkMax": 251,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/13",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "9e9c8e886220b2b15ae842031056ec32f62d0e8a0aa6efcaab18a19ef2f27eb3",
+      "observationId": "ebc3f80f098feb3db652f6c5ffdd827d7b88e48f1ebf235c80b737f5a2679072",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_warrior_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_warrior_9",
+        "slot": "weapon",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "warrior"
+        ],
+        "values": {
+          "atkMin": 196,
+          "atkMax": 276,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/14",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "a67324fbc2d780b6ad410d2383cad19345d2f86cf1cc1534fec54fdd03817bca",
+      "observationId": "45278b3788c3902682dfd232305e9efb3bc8b6895a3fb9017db393e772b41cb4",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_ninja_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_ninja_7",
+        "slot": "weapon",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "ninja"
+        ],
+        "values": {
+          "atkMin": 158,
+          "atkMax": 223,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/27",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "0eb1d8c46b37cc014200d104db02ef17521d2bda10b58639eec29ccbe9d43f13",
+      "observationId": "f42b6d340f954a71e13a7cec272aabc4ef85d683c03bdda14eda74c874e259a9",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_ninja_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_ninja_8",
+        "slot": "weapon",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "ninja"
+        ],
+        "values": {
+          "atkMin": 178,
+          "atkMax": 251,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/28",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "5f00ef2e705428e9616ae1c0642b9b4c393051b03f44d20aceba5ee32717500f",
+      "observationId": "d2830f47e9fb93467dedba28983d8f4d869adeb0fa1b2147863f4c9a3e03b292",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_ninja_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_ninja_9",
+        "slot": "weapon",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "ninja"
+        ],
+        "values": {
+          "atkMin": 196,
+          "atkMax": 276,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/29",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "b15bca8d79176ac385f43413e8545cdd044c941b1f2fab6d7eaeee5d7f186d93",
+      "observationId": "63033fc22e67e6f820fde4bb3db1d9dd500c099df9bfb037605b99ddcd3ffaf6",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_mage_blade_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_mage_blade_7",
+        "slot": "weapon",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "mage_blade"
+        ],
+        "values": {
+          "atkMin": 158,
+          "atkMax": 223,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/42",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "dcf6d38d1e313ebd6f4e29061c8b8ac223aec4e7a18382cb121bf05b967fce33",
+      "observationId": "454fdc5c4c11352b0444387e44fe5f2d87879fbd1c47da1908e0bac33517289c",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_mage_blade_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_mage_blade_8",
+        "slot": "weapon",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "mage_blade"
+        ],
+        "values": {
+          "atkMin": 178,
+          "atkMax": 251,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/43",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "23f2d228a93d31da39b3bd5d4c9947c4c4cbef1e5cc8065ed6ab33c52e2957a1",
+      "observationId": "8959a40567b6302d1271990995e35d018411a3b6beba8788e861e6257d0ba8cb",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_mage_blade_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_mage_blade_9",
+        "slot": "weapon",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "mage_blade"
+        ],
+        "values": {
+          "atkMin": 196,
+          "atkMax": 276,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/44",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "9c352beec09f2121a2b33195006dacbb960333af71f3d52e44fedc5880cb47b2",
+      "observationId": "2af43cb0592a98ed40fc050811c2162f30143abe8778a9183aeeee7cb94a3596",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_shaman_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_shaman_7",
+        "slot": "weapon",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "shaman"
+        ],
+        "values": {
+          "atkMin": 158,
+          "atkMax": 223,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/57",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "30278a4e910e6cd2cd83f27120630aaf5d3aa4c1169303c73df7a98909be6303",
+      "observationId": "3530298405b6c932d2f4cef77fceafc301dd15fcc0f90326bdbd8b99dfdb8f4c",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_shaman_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_shaman_8",
+        "slot": "weapon",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "shaman"
+        ],
+        "values": {
+          "atkMin": 178,
+          "atkMax": 251,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/58",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "eeab5d6fec94813730cafddef8acd09ef64d5251ea3565e60aecce85bd8cf7f5",
+      "observationId": "ed1e0bb931f3af014a14b8927259d7b4211e7bf752de834d577054c5db619884",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_shaman_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_shaman_9",
+        "slot": "weapon",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "shaman"
+        ],
+        "values": {
+          "atkMin": 196,
+          "atkMax": 276,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/59",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "288385b913a777493243c4868691cfc5dce47e6a6e89aea38deabfa6a85c45ef",
+      "observationId": "2a4dd52e2e60a0fd88f14c32d9c9c14811adf3a230d5fd624d893596d846867b",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_warrior_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_warrior_7",
+        "slot": "armor",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "warrior"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 129,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/70",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "c63e751c970e34789b4962afced2eab28dbbc7ec4d50f240c80d1fa30229ff8a",
+      "observationId": "6d63c1c3697474d53e556d62b12bd6dc011c5e1ef173bc3c29e8d4456c62c770",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_warrior_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_warrior_8",
+        "slot": "armor",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "warrior"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 145,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/71",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "299d6ba4afbc716285af54ea5f8c7298f3ef83360b833c0c39d0b10cd53ad662",
+      "observationId": "de71f7c9f398659d2f61694adbbd8aacb7db372a25556d503e1e820434b2946a",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_warrior_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_warrior_9",
+        "slot": "armor",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "warrior"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 160,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/72",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "49ebae33465d1236bd3448ca8c8222f8e25700e6eae8ab7e07b9d9bcf5dfe84c",
+      "observationId": "25138f328292e55b3edcaba4203e16752320c7662d65f5c7abb9df0110c33873",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_ninja_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_ninja_7",
+        "slot": "armor",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "ninja"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 129,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/83",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "e8f84b36f257476a02385a1a2a2d0e5954d315cd72ec9a840d22462baa55e7bf",
+      "observationId": "abece1b57d3c4c8146d08b0fa98dd28693cd17cb316924df1a705a7226d90349",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_ninja_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_ninja_8",
+        "slot": "armor",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "ninja"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 145,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/84",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "2843eae54fed46fe656be148f480ce7efe4090346a56d7c19862707b3b6cce27",
+      "observationId": "b3e8c0177a6e02142845eb41ae393b52c28fc9e55869dfa288b79b802f708132",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_ninja_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_ninja_9",
+        "slot": "armor",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "ninja"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 160,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/85",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "6fd7376ff0e8d50f47c4a29000d02001170aa1140c624db9d9013e3ce2957a3d",
+      "observationId": "b02837afdaa8711e2dcc45471aa2edb0b7dda68df5a88f9f976000d1619d5e41",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_mage_blade_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_mage_blade_7",
+        "slot": "armor",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "mage_blade"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 129,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/96",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "4daea90637e6697607af6d8abf4121822cea51ac5d26f6adcc128f5d32f05041",
+      "observationId": "75e3f37cf64beb591dd7f9a1ae1c96fca2406902d2eb61385185402418232ea7",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_mage_blade_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_mage_blade_8",
+        "slot": "armor",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "mage_blade"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 145,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/97",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "a2322075ee895ed3abf8e8beb64cb7c14ead5ac8bc700a2a21f0e1f0834d4a05",
+      "observationId": "d5b1b20c6ea7baf9dafeb247bfde80707c47063757db36dcfc717b494e6ee12f",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_mage_blade_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_mage_blade_9",
+        "slot": "armor",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "mage_blade"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 160,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/98",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "c663cb760d2834a9ad8fe70135c43cb5191da3517fac7095c9d0298672eda86e",
+      "observationId": "2024114e150114c8eb7b4e88dcdc41886b41a432263e97df8c8f0bf51ff0d6df",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_shaman_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_shaman_7",
+        "slot": "armor",
+        "level": 77,
+        "tier": 7,
+        "classes": [
+          "shaman"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 129,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 17325,
+        "buyPrice": 86625
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/109",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "7e85c8fab32b314f7b02ed3b8c95ad1755ba2ce0901ac9ffff0bd7dc8fc81e74",
+      "observationId": "3f5f1ff1da8030a81ebd024b6ee684724ff59c6a3150af9d45583473ebb3aff5",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_shaman_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_shaman_8",
+        "slot": "armor",
+        "level": 87,
+        "tier": 8,
+        "classes": [
+          "shaman"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 145,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 19575,
+        "buyPrice": 97875
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/110",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "2c40c76494fe11b5baf037fb135587337e447512c2580df78316eeacbce4cdc3",
+      "observationId": "0dbbba404a9b448172631ec96e0d1e5d805c9187a9e02a5e0330fe98faaace51",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_shaman_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_shaman_9",
+        "slot": "armor",
+        "level": 96,
+        "tier": 9,
+        "classes": [
+          "shaman"
+        ],
+        "portraitTier": 5,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 160,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 21600,
+        "buyPrice": 108000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/111",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "c5dd839b8c85d870687fca729285d8a80b28a8079fb513a67794cfba21e42fa1",
+      "observationId": "8eb73b53dd45e47f4b8c153a0b5f4feed04a619dec9eb31d9b565d4f04c0d6c1",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "helmet_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "helmet_7",
+        "slot": "helmet",
+        "level": 80,
+        "tier": 7,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 67,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/123",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "dd6e612e76a17a6f53252a74401eb8149b09f42344bfb582b4c264a758dd05c5",
+      "observationId": "3448d335db6b7540ce1b5feda1884a72b390ac36b68fd019ebbce37cb77804ae",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "helmet_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "helmet_8",
+        "slot": "helmet",
+        "level": 90,
+        "tier": 8,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 75,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/124",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "035d0dd32baafecf0fcd86894b352c31cc506c6c6ecf518bc58c11bae90c24e5",
+      "observationId": "ea82d77580041fcf2c6477266b5ac6c3bfd9df9d2eca22bdb339d4b95b71c6c4",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "helmet_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "helmet_9",
+        "slot": "helmet",
+        "level": 99,
+        "tier": 9,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 82,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/125",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "9b11e67187d6ce795826dcbcaeaf734034803922c721ddc8f19316d60465f039",
+      "observationId": "97a8038ae9157a865ba095c308bb7bc436d80b96437ce3d6be83333dab894e46",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "shield_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "shield_7",
+        "slot": "shield",
+        "level": 80,
+        "tier": 7,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 84,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/137",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "688121f8ee4fcc3e5a01a0ceb8abff47d4c5cfcb3ec482ab16b0fe1bba1abd41",
+      "observationId": "b31b354d0b25f63b7fb0167c7de6843e133c34acac2c38a6a261cdb731202afe",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "shield_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "shield_8",
+        "slot": "shield",
+        "level": 90,
+        "tier": 8,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 94,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/138",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "4d2e8d8b1130853ee88ad9deac209a2bc5193d039296da4c32206c147d7386a8",
+      "observationId": "748368eb8bdfecef55815cb5b21500a66286a7c7c852aad5173357e0d48e80ab",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "shield_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "shield_9",
+        "slot": "shield",
+        "level": 99,
+        "tier": 9,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 103,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/139",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "317a107767ceaeeb10da6b2bbe89ba154acf12ab59a8e86dfc223e535f0b56e7",
+      "observationId": "af2c7d18eafa4830ffe0a7241f05119db453f98264e4d8b3bd2753cb1e8ce9b6",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "boots_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "boots_7",
+        "slot": "boots",
+        "level": 80,
+        "tier": 7,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 50,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/151",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "4ea63ba6712d469e27f5253c9a430c3ee9a617b78f8b77ef5f49d4aaca33174d",
+      "observationId": "e0c959ed8d5a775f4f42f466cbf8dfe33a6c3a68384890b47e2167a3786062c6",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "boots_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "boots_8",
+        "slot": "boots",
+        "level": 90,
+        "tier": 8,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 56,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/152",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "0581b273b43fe542c9fb8aeeae6e26ada32b85d3b60101206cba5569f9688b54",
+      "observationId": "35a5fe2e2c4164e83e05606fbf71681935a2fba3dafd84cc26b71d34f2bb382c",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "boots_9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "boots_9",
+        "slot": "boots",
+        "level": 99,
+        "tier": 9,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 61,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/153",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "11155cd2c8db2eec78fd59c7c718eb9c9811506161001ccadb02b5b5888a2de3",
+      "observationId": "2060bd970c135613fb68ba1072a07952d0b66dbbae978f76760bdc5cb23980a1",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "bracelet_6",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "bracelet_6",
+        "slot": "bracelet",
+        "level": 80,
+        "tier": 7,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 990,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/163",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "888c63b5bba45ebe2721a6f02cef879a5c2ae14d1334f476bfd8ade82b458711",
+      "observationId": "02667ce242e07e16d1f06e13bd7a7d8c1b4b4cd217f4631b8759f4acae71cf2e",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "bracelet_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "bracelet_7",
+        "slot": "bracelet",
+        "level": 90,
+        "tier": 8,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 1110,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/164",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "2fdaa41e3c26131f345d74ea24f223c23c952122754f6f8e8389e05334899f2f",
+      "observationId": "2103bdb59e8f35aca1f899e37ecacea4eaf7a7b410b9a5df62d3872b74a3cbd4",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "bracelet_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "bracelet_8",
+        "slot": "bracelet",
+        "level": 99,
+        "tier": 9,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 1218,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/165",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "d7e34b799ff6bd7b0b0bc5a81e6bc4ef1976207781a0f0378e06a8d3ad2270df",
+      "observationId": "8c879c09834411324fe304b6e0e6fd754735be25fb45debc08fbc9c8332eac31",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "necklace_6",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "necklace_6",
+        "slot": "necklace",
+        "level": 80,
+        "tier": 7,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0.09,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/175",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "820854b8ca845cccd52238548de56c51e085aed6a62d453466bcacfb46a6bd25",
+      "observationId": "c54ebd612d625fc4b217f2a4868c3ace1a6f46441d3e895462c830355fe95739",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "necklace_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "necklace_7",
+        "slot": "necklace",
+        "level": 90,
+        "tier": 8,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0.1,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/176",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "84b4c7febdecef6dd6ad9b434bca1ae1739ad4f7619857c92309a03887b20ae2",
+      "observationId": "1ead0d94ec1a2c289f3ce7a99303b6d70900424b6dcd78cea43ed83c6b05beaf",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "necklace_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "necklace_8",
+        "slot": "necklace",
+        "level": 99,
+        "tier": 9,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0.109,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/177",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "53f3db7be5fefdaf0955c08eaae97d8b30722aa6df02bea0cb01dc73f43155e4",
+      "observationId": "9191e021131584e1505f00ad48490e5e0353e73e48997bacf37155031e99a479",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "earrings_6",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "earrings_6",
+        "slot": "earrings",
+        "level": 80,
+        "tier": 7,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 42
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/187",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "0f386175c3c2fc10b028689239fda713d3970ffe939ca9168dc265c43ad590b3",
+      "observationId": "0dec2ea3a211e020daca21287f9804fb5ec6b61b6a64ca464530d9b5c394ebf7",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "earrings_7",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "earrings_7",
+        "slot": "earrings",
+        "level": 90,
+        "tier": 8,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 47
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/188",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "440deb2013d0f0cd6a2f40f9331164ef3e2e4a71667e2aa777ef52e6cbe4ba66",
+      "observationId": "0bf2b710381aebf575e6814c4f9d5c0b5d472358a430d84cceee413031e1f7da",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "earrings_8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "earrings_8",
+        "slot": "earrings",
+        "level": 99,
+        "tier": 9,
+        "classes": null,
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 52
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/189",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "afb41d5a71ae803bcb78e7f806594b886d0c6d5bb8281c4ac7d3fbdf4a0db242",
+      "observationId": "d2cee3f06ac00d23ab77fee8677347e6be89eae1ba3f8872c444bc9714ecc471",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_warrior_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_warrior_set_m8",
+        "slot": "weapon",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "warrior"
+        ],
+        "art": "w_warrior_5",
+        "family": "m8",
+        "values": {
+          "atkMin": 164,
+          "atkMax": 231,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/246",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "7b937d81290359561174349fb5e1699324a0d79ae8ee883a58cb02ecc7730f3f",
+      "observationId": "f217f0d41afb2842a280cef8f7f76b0c6caf571c4d9610af3574c284c67dbb36",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_warrior_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_warrior_set_m8",
+        "slot": "armor",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "warrior"
+        ],
+        "portraitTier": 5,
+        "art": "a_warrior_5",
+        "portrait": "set_m8",
+        "family": "m8",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 134,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/247",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "b95a4b6a225458a5fd59613da2e3969ed867d27ca23b73baebdce96039245f53",
+      "observationId": "f31ad4d7ef707bda6c37f692f2dd09acd2c99678ac02e3919baf0af31fb3635f",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_ninja_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_ninja_set_m8",
+        "slot": "weapon",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "ninja"
+        ],
+        "art": "w_ninja_5",
+        "family": "m8",
+        "values": {
+          "atkMin": 164,
+          "atkMax": 231,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/248",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "a57d1b60d1d3f9dce76e2074569755233e6abd9f0ff2c67d84354dd802e44b80",
+      "observationId": "b3b343d3d53ef8bb4f5be728f83ee2057d6a239bf5dceafa476552ff61c913bd",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_ninja_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_ninja_set_m8",
+        "slot": "armor",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "ninja"
+        ],
+        "portraitTier": 5,
+        "art": "a_ninja_5",
+        "portrait": "set_m8",
+        "family": "m8",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 134,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/249",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "d3550f71143f68ff4f99622258ccd59e42708facf692aea765d6a3506f4434c5",
+      "observationId": "a561b4fb865de7bc3dfd6c96bfa438a8494f92e54b13b07d552bb7f2472dcd13",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_shaman_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_shaman_set_m8",
+        "slot": "weapon",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "shaman"
+        ],
+        "art": "w_shaman_5",
+        "family": "m8",
+        "values": {
+          "atkMin": 164,
+          "atkMax": 231,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/250",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "acabba1d224deccbe718cf8f3bb6777daf5553a31beea6e42b582ce3d6ea5317",
+      "observationId": "c7d69ea8578618632fcc4ac6c76214639f1249e14bc1e4a17912287a210ba78d",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_shaman_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_shaman_set_m8",
+        "slot": "armor",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "shaman"
+        ],
+        "portraitTier": 5,
+        "art": "a_shaman_5",
+        "portrait": "set_m8",
+        "family": "m8",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 134,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/251",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "3037c4902a739d22f1d8bcd4e5bbb6f72129511232ee9584ea71f8beb6d4b7fd",
+      "observationId": "87210cc1d83530f22c84b668144bec8109025be4c92a457dec0579024ecfce0a",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_mage_blade_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_mage_blade_set_m8",
+        "slot": "weapon",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "mage_blade"
+        ],
+        "art": "w_mage_blade_5",
+        "family": "m8",
+        "values": {
+          "atkMin": 164,
+          "atkMax": 231,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/252",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "888d620aed3ee0cf1b90a9e646a28009045375c138c2cc55f9fb584b07ec82ec",
+      "observationId": "825079303bdcdcf6be9c0ccc9fa2abcb3807e8445581c81f1b80d7cc74246ca1",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_mage_blade_set_m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_mage_blade_set_m8",
+        "slot": "armor",
+        "level": 80,
+        "tier": 7,
+        "classes": [
+          "mage_blade"
+        ],
+        "portraitTier": 5,
+        "art": "a_mage_blade_5",
+        "portrait": "set_m8",
+        "family": "m8",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 134,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 18000,
+        "buyPrice": 90000
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/253",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "deda92e491cea4164b208fcd264d29f5698b4ae0dc1bdec67e69803c0a7f1f76",
+      "observationId": "e839f380b25a856349a66ec75bb3e5ff112d0a808ffbe0868e55e5a048d3eff4",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_warrior_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_warrior_set_m9",
+        "slot": "weapon",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "warrior"
+        ],
+        "art": "w_warrior_5",
+        "family": "m9",
+        "values": {
+          "atkMin": 184,
+          "atkMax": 259,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/254",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "90d6c97bd4eb8cc2f9a97e4b09023e8dc01231bb2e669de9f8ef07312ce0fa87",
+      "observationId": "c4cbd86a4952607a03505a4cb9c63912f6c8f68c636eb3560922d3af44fc4ab5",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_warrior_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_warrior_set_m9",
+        "slot": "armor",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "warrior"
+        ],
+        "portraitTier": 5,
+        "art": "a_warrior_5",
+        "portrait": "set_m9",
+        "family": "m9",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 150,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/255",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "b9ed3ed59fbdab4040ba06741f756f7cc15ba1c00c809b42dc12a60cdbc96f4d",
+      "observationId": "cac7b61a2a2416c5a6b9b9fb2902e29b52d9559b9130b59473cdbeb0303b6843",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_ninja_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_ninja_set_m9",
+        "slot": "weapon",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "ninja"
+        ],
+        "art": "w_ninja_5",
+        "family": "m9",
+        "values": {
+          "atkMin": 184,
+          "atkMax": 259,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/256",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "5c831d99e8bd3b99c3e918964c5ae5017265a4e8ad75106eeb55193af6b86117",
+      "observationId": "c6f03f1bba45e21982d738d2d40819a0b86679b8f43a6570ce7730f144bb63dd",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_ninja_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_ninja_set_m9",
+        "slot": "armor",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "ninja"
+        ],
+        "portraitTier": 5,
+        "art": "a_ninja_5",
+        "portrait": "set_m9",
+        "family": "m9",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 150,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/257",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "bfc3c585df173e46b452280808325980e05d82d4b944395e1c2575e36efa7742",
+      "observationId": "c233ee5cd1be510115f80948cdd859c5592c19f9ac3dc97073e3abe4f1304e4f",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_shaman_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_shaman_set_m9",
+        "slot": "weapon",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "shaman"
+        ],
+        "art": "w_shaman_5",
+        "family": "m9",
+        "values": {
+          "atkMin": 184,
+          "atkMax": 259,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/258",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "438c361e9e55600bbea669964af1b9303e90fd7464c311707016b100b5c48434",
+      "observationId": "cae19f0a30dfab28b69e1433d83f94f46cac8a835c74ef776057f49ca8a2aadc",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_shaman_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_shaman_set_m9",
+        "slot": "armor",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "shaman"
+        ],
+        "portraitTier": 5,
+        "art": "a_shaman_5",
+        "portrait": "set_m9",
+        "family": "m9",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 150,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/259",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "dffb635d896992e0123475be21590b29073df3e45c298f4b2afce9ea12c5091e",
+      "observationId": "940baa255076018733f2bcea32d2029c210f8e97905c624d04154ae37ceb7b99",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_mage_blade_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_mage_blade_set_m9",
+        "slot": "weapon",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "mage_blade"
+        ],
+        "art": "w_mage_blade_5",
+        "family": "m9",
+        "values": {
+          "atkMin": 184,
+          "atkMax": 259,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/260",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "d1239fbce751b3527a13257ac02bb4ea14986cf682e0820535e634dd882410ca",
+      "observationId": "e35fdcb72ae659ddd35dfbf5bb15b02ba954c451a849e10464d448d3630b14dc",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_mage_blade_set_m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_mage_blade_set_m9",
+        "slot": "armor",
+        "level": 90,
+        "tier": 8,
+        "classes": [
+          "mage_blade"
+        ],
+        "portraitTier": 5,
+        "art": "a_mage_blade_5",
+        "portrait": "set_m9",
+        "family": "m9",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 150,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 20250,
+        "buyPrice": 101250
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/261",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "9b7e6b7e37dc802e55be60a864cb6b79c24fac5451f7edceefeb319a8f034b99",
+      "observationId": "d2f14360821a0d4647c995f73a1dee6e6608d343c6fd31fc676f68f24557fc80",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_warrior_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_warrior_set_m10",
+        "slot": "weapon",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "warrior"
+        ],
+        "art": "w_warrior_5",
+        "family": "m10",
+        "values": {
+          "atkMin": 202,
+          "atkMax": 284,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/262",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "a6414cbff2846ddb1dba8bb0d4b360c5ad230251e9ce654c037e0da1095313b1",
+      "observationId": "59d8396192d913fb3e0d0998dafdefc5d840af21a737760fc43d1425cfc275bd",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_warrior_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_warrior_set_m10",
+        "slot": "armor",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "warrior"
+        ],
+        "portraitTier": 5,
+        "art": "a_warrior_5",
+        "portrait": "set_m10",
+        "family": "m10",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 164,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/263",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "e6895b3df7c9a7ec9bc95b434a3c23016a65ffcad39e4d98efcbc9a46ffa2bf8",
+      "observationId": "62e9c171d682d1335ba9927a0c81e358746cbbbe421956d02b4b9eabea7d3947",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_ninja_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_ninja_set_m10",
+        "slot": "weapon",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "ninja"
+        ],
+        "art": "w_ninja_5",
+        "family": "m10",
+        "values": {
+          "atkMin": 202,
+          "atkMax": 284,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/264",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "15e1ef602b79c2b852e236490d2eccf628a7510b2fa38cd9aa9df83f8579dbe3",
+      "observationId": "9ffdfcdc3a695a42d12bd1d80b13cfd814daf24b3c90cd9c2a26aa911d8a8801",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_ninja_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_ninja_set_m10",
+        "slot": "armor",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "ninja"
+        ],
+        "portraitTier": 5,
+        "art": "a_ninja_5",
+        "portrait": "set_m10",
+        "family": "m10",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 164,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/265",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "48ce89b4b9d76f4f73ca363fd7ac0de24f5dcd92bba36746b619ffacf4c8589d",
+      "observationId": "6d30df63d27102fac3ce0e719c710c43fe2b6b307a489383dd53ce76d777d458",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_shaman_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_shaman_set_m10",
+        "slot": "weapon",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "shaman"
+        ],
+        "art": "w_shaman_5",
+        "family": "m10",
+        "values": {
+          "atkMin": 202,
+          "atkMax": 284,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/266",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "73a7f65f3c1b2a67a1132e79781a114bdad311b6ada8f991cd91d35a65365baf",
+      "observationId": "f5eca4b749dd58db1fcfcafe11eeae8b7bc93e8c4e20535d9637dec69fecb1f3",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_shaman_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_shaman_set_m10",
+        "slot": "armor",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "shaman"
+        ],
+        "portraitTier": 5,
+        "art": "a_shaman_5",
+        "portrait": "set_m10",
+        "family": "m10",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 164,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/267",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "dd674da6af5aeacb71c8baa8eccbe887b684323dcf69527663738b18ffb1c257",
+      "observationId": "cb99018d2033e8a52ce38b52367c0fa4f6a794ff1e4049327eb0dc64c63cd6ed",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "w_mage_blade_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "w_mage_blade_set_m10",
+        "slot": "weapon",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "mage_blade"
+        ],
+        "art": "w_mage_blade_5",
+        "family": "m10",
+        "values": {
+          "atkMin": 202,
+          "atkMax": 284,
+          "def": 0,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/268",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "3736c18964bff01d90af49ce5e2b38d8db21604a3ebc996fad30a290be24ed8d",
+      "observationId": "69914690f805656c422e27bf90d1edebc51cef5166b3b84dbef26289e986c718",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "items",
+      "nameHu": "Felszerelések",
+      "key": "a_mage_blade_set_m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "a_mage_blade_set_m10",
+        "slot": "armor",
+        "level": 99,
+        "tier": 9,
+        "classes": [
+          "mage_blade"
+        ],
+        "portraitTier": 5,
+        "art": "a_mage_blade_5",
+        "portrait": "set_m10",
+        "family": "m10",
+        "values": {
+          "atkMin": 0,
+          "atkMax": 0,
+          "def": 164,
+          "maxHp": 0,
+          "crit": 0,
+          "attack": 0
+        },
+        "sellPrice": 22275,
+        "buyPrice": 111375
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/items/269",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "51f2934e1ff90b39c8e392355a5c86753a18a6b7a0320e693e4839e30ef68482",
+      "observationId": "557308180be49e22bbd593655656bc6590f29925c4bea862476c3d39bd78b071",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "families",
+      "nameHu": "Szettcsaládok",
+      "key": "m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "m8",
+        "bossId": "boss_m8",
+        "mapIndex": 8,
+        "itemLevel": 80,
+        "marks": {
+          "win": 1,
+          "firstKill": 4,
+          "loss": 1,
+          "paidLoss": 0,
+          "hardFirst": 4
+        },
+        "set": {
+          "id": "set_m8",
+          "icon": "icons/set_m8",
+          "slots": [
+            "weapon",
+            "armor",
+            "helmet",
+            "bracelet",
+            "necklace",
+            "earrings"
+          ],
+          "bonuses": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "stat": "attack",
+                  "value": 31
+                }
+              ]
+            },
+            {
+              "pieces": 4,
+              "stats": [
+                {
+                  "stat": "vsAnimal",
+                  "value": 0.08
+                },
+                {
+                  "stat": "vsBoss",
+                  "value": 0.08
+                }
+              ]
+            },
+            {
+              "pieces": 6,
+              "stats": [
+                {
+                  "stat": "critDamage",
+                  "value": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "unique": {
+          "id": "uniq_m8",
+          "icon": "icons/uniq_m8",
+          "slot": "shield",
+          "lines": [
+            {
+              "type": "maxHp",
+              "tier": 4
+            },
+            {
+              "type": "defence",
+              "tier": 4
+            },
+            {
+              "type": "potionHeal",
+              "tier": 4
+            }
+          ],
+          "effect": {
+            "kind": "critHeal",
+            "value": 0.3,
+            "storm": 0.44
+          },
+          "stormTier": 5
+        },
+        "loot": {
+          "set": {
+            "B": 0.11,
+            "A": 0.135,
+            "S": 0.17,
+            "first": 1,
+            "hard": 0.6
+          },
+          "unique": {
+            "B": 0.015,
+            "A": 0.018,
+            "S": 0.021,
+            "first": 0.015,
+            "hard": 0.105
+          },
+          "trophies": {
+            "B": 1,
+            "A": 1,
+            "S": 2,
+            "first": 3,
+            "hard": 3
+          }
+        }
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/families/families/7",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "f37cd88dd9ca8639962217301037f6a0ab9306afc66308c692f7b80915a72aad",
+      "observationId": "1c1f4df948a98b5cb3f91855eef793b2b5f1173e9df9b42659d3711b9010f1d1",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "families",
+      "nameHu": "Szettcsaládok",
+      "key": "m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "m9",
+        "bossId": "boss_m9",
+        "mapIndex": 9,
+        "itemLevel": 90,
+        "marks": {
+          "win": 1,
+          "firstKill": 4,
+          "loss": 1,
+          "paidLoss": 0,
+          "hardFirst": 4
+        },
+        "set": {
+          "id": "set_m9",
+          "icon": "icons/set_m9",
+          "slots": [
+            "weapon",
+            "armor",
+            "helmet",
+            "bracelet",
+            "necklace",
+            "earrings"
+          ],
+          "bonuses": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "stat": "maxHp",
+                  "value": 270
+                }
+              ]
+            },
+            {
+              "pieces": 4,
+              "stats": [
+                {
+                  "stat": "vsUndead",
+                  "value": 0.08
+                },
+                {
+                  "stat": "vsBoss",
+                  "value": 0.08
+                }
+              ]
+            },
+            {
+              "pieces": 6,
+              "stats": [
+                {
+                  "stat": "damageTaken",
+                  "value": 0.075
+                }
+              ]
+            }
+          ]
+        },
+        "unique": {
+          "id": "uniq_m9",
+          "icon": "icons/uniq_m9",
+          "slot": "boots",
+          "lines": [
+            {
+              "type": "evade",
+              "tier": 4
+            },
+            {
+              "type": "maxHp",
+              "tier": 4
+            },
+            {
+              "type": "defence",
+              "tier": 4
+            }
+          ],
+          "effect": {
+            "kind": "cadence",
+            "value": 0.17,
+            "storm": 0.25,
+            "every": 3
+          },
+          "stormTier": 5
+        },
+        "loot": {
+          "set": {
+            "B": 0.11,
+            "A": 0.135,
+            "S": 0.17,
+            "first": 1,
+            "hard": 0.6
+          },
+          "unique": {
+            "B": 0.015,
+            "A": 0.018,
+            "S": 0.021,
+            "first": 0.015,
+            "hard": 0.105
+          },
+          "trophies": {
+            "B": 1,
+            "A": 1,
+            "S": 2,
+            "first": 3,
+            "hard": 3
+          }
+        }
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/families/families/8",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "85222816b69ce6c5730cd3b2cf7395c11309f771cd5455c014ef8d8119d75572",
+      "observationId": "16feb14545186643565b13caeec530ad1bdc7220121d0b9b5197e0992962b736",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "families",
+      "nameHu": "Szettcsaládok",
+      "key": "m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "m10",
+        "bossId": "boss_m10",
+        "mapIndex": 10,
+        "itemLevel": 99,
+        "marks": {
+          "win": 1,
+          "firstKill": 4,
+          "loss": 1,
+          "paidLoss": 0,
+          "hardFirst": 4
+        },
+        "set": {
+          "id": "set_m10",
+          "icon": "icons/set_m10",
+          "slots": [
+            "weapon",
+            "armor",
+            "helmet",
+            "bracelet",
+            "necklace",
+            "earrings"
+          ],
+          "bonuses": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "stat": "attack",
+                  "value": 35
+                }
+              ]
+            },
+            {
+              "pieces": 4,
+              "stats": [
+                {
+                  "stat": "vsBandit",
+                  "value": 0.08
+                },
+                {
+                  "stat": "vsBoss",
+                  "value": 0.08
+                }
+              ]
+            },
+            {
+              "pieces": 6,
+              "stats": [
+                {
+                  "stat": "critDamage",
+                  "value": 0.675
+                }
+              ]
+            }
+          ]
+        },
+        "unique": {
+          "id": "uniq_m10",
+          "icon": "icons/uniq_m10",
+          "slot": "shield",
+          "lines": [
+            {
+              "type": "maxHp",
+              "tier": 4
+            },
+            {
+              "type": "defence",
+              "tier": 4
+            },
+            {
+              "type": "potionHeal",
+              "tier": 4
+            }
+          ],
+          "effect": {
+            "kind": "thorns",
+            "value": 0.14,
+            "storm": 0.21
+          },
+          "stormTier": 5
+        },
+        "loot": {
+          "set": {
+            "B": 0.11,
+            "A": 0.135,
+            "S": 0.17,
+            "first": 1,
+            "hard": 0.6
+          },
+          "unique": {
+            "B": 0.015,
+            "A": 0.018,
+            "S": 0.021,
+            "first": 0.015,
+            "hard": 0.105
+          },
+          "trophies": {
+            "B": 1,
+            "A": 1,
+            "S": 2,
+            "first": 3,
+            "hard": 3
+          }
+        }
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/families/families/9",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "66b9d7472ce7150d1757b4ff370101d2a3ddc9764876627909db805c70edfae6",
+      "observationId": "e3a8b95ab62aa2790b2d5342feaa6a4a887fd32bdb59d887d9d30b0272f376d6",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "sets",
+      "nameHu": "Szettcsalád bónuszszabályai",
+      "key": "m8",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "familyLevel": 80,
+        "full": [
+          {
+            "pieces": 2,
+            "stats": [
+              {
+                "stat": "attack",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 4,
+            "stats": [
+              {
+                "stat": "maxHp",
+                "tier": 3
+              },
+              {
+                "stat": "vsBoss",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 6,
+            "stats": [
+              {
+                "stat": "critDamage",
+                "tier": 5
+              }
+            ]
+          }
+        ],
+        "classic": [
+          {
+            "pieces": 2,
+            "stats": [
+              {
+                "stat": "attack",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 3,
+            "stats": [
+              {
+                "stat": "maxHp",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 4,
+            "stats": [
+              {
+                "stat": "vsBoss",
+                "tier": 3
+              },
+              {
+                "stat": "critDamage",
+                "tier": 3
+              }
+            ]
+          }
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/spine/sets/m8",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "b9f961e4618bae9c0b58e5bb8faf6ffd87fdd252a6a3406385ed0c4f4d0cd056",
+      "observationId": "9ba14cf900bff352153e87a1880aca3a5b762b82fd01e35ee1865e6b969f8528",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "sets",
+      "nameHu": "Szettcsalád bónuszszabályai",
+      "key": "m9",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "familyLevel": 90,
+        "full": [
+          {
+            "pieces": 2,
+            "stats": [
+              {
+                "stat": "maxHp",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 4,
+            "stats": [
+              {
+                "stat": "attack",
+                "tier": 3
+              },
+              {
+                "stat": "vsBoss",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 6,
+            "stats": [
+              {
+                "stat": "damageTaken",
+                "tier": 5
+              }
+            ]
+          }
+        ],
+        "classic": [
+          {
+            "pieces": 2,
+            "stats": [
+              {
+                "stat": "maxHp",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 3,
+            "stats": [
+              {
+                "stat": "attack",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 4,
+            "stats": [
+              {
+                "stat": "vsBoss",
+                "tier": 3
+              },
+              {
+                "stat": "damageTaken",
+                "tier": 3
+              }
+            ]
+          }
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/spine/sets/m9",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "840b90ea3b58530e53cbee5236a3aedc2285a608ddccc50b9bee25c48451996c",
+      "observationId": "1b607cd57fccc83d9303a1755f52d087b014ab0081fb16ce783e2a9a9ec9aace",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "sets",
+      "nameHu": "Szettcsalád bónuszszabályai",
+      "key": "m10",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "familyLevel": 99,
+        "full": [
+          {
+            "pieces": 2,
+            "stats": [
+              {
+                "stat": "attack",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 4,
+            "stats": [
+              {
+                "stat": "maxHp",
+                "tier": 3
+              },
+              {
+                "stat": "vsBoss",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 6,
+            "stats": [
+              {
+                "stat": "critDamage",
+                "tier": 5
+              }
+            ]
+          }
+        ],
+        "classic": [
+          {
+            "pieces": 2,
+            "stats": [
+              {
+                "stat": "attack",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 3,
+            "stats": [
+              {
+                "stat": "maxHp",
+                "tier": 3
+              }
+            ]
+          },
+          {
+            "pieces": 4,
+            "stats": [
+              {
+                "stat": "vsBoss",
+                "tier": 3
+              },
+              {
+                "stat": "critDamage",
+                "tier": 3
+              }
+            ]
+          }
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/spine/sets/m10",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "556d7cfdc2ecf01292a2269c3d21e63050567548263a483a15df34954c752776",
+      "observationId": "0aaefbb8f7847b7ba23ee284db1a1e19837513f36e66babc15971c4a6f843277",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "dungeons",
+      "nameHu": "Kazamaták",
+      "key": "spirit_well",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "spirit_well",
+        "keyId": "key_spirit_well",
+        "minLevel": 74,
+        "maxLevel": 92,
+        "keyCoins": 20,
+        "keysPerDay": 3,
+        "firstClearCoins": 25,
+        "minFreeSlots": 2,
+        "heroic": {
+          "minLevel": 80,
+          "keyCost": 2,
+          "firstClearCoins": 10,
+          "rooms": [
+            {
+              "room": 1,
+              "creatureId": "d_spirit_well_lamp",
+              "role": "regular",
+              "level": 76,
+              "maxHp": 44486,
+              "atkMin": 5354,
+              "atkMax": 7321,
+              "def": 705.7901756408928,
+              "harcero": 18901,
+              "xp": 2584,
+              "nyang": 3420,
+              "item": false
+            },
+            {
+              "room": 2,
+              "creatureId": "d_spirit_well_lamp",
+              "role": "regular",
+              "level": 76,
+              "maxHp": 47156,
+              "atkMin": 5676,
+              "atkMax": 7760,
+              "def": 705.7901756408928,
+              "harcero": 20036,
+              "xp": 2584,
+              "nyang": 3420,
+              "item": false
+            },
+            {
+              "room": 3,
+              "creatureId": "d_spirit_well_goblin",
+              "role": "regular",
+              "level": 77,
+              "maxHp": 52119,
+              "atkMin": 6274,
+              "atkMax": 8577,
+              "def": 722.1251747948744,
+              "harcero": 22165,
+              "xp": 2683,
+              "nyang": 3465,
+              "item": false
+            },
+            {
+              "room": 4,
+              "creatureId": "d_spirit_well_goblin",
+              "role": "regular",
+              "level": 77,
+              "maxHp": 54911,
+              "atkMin": 6610,
+              "atkMax": 9037,
+              "def": 722.1251747948744,
+              "harcero": 23352,
+              "xp": 2683,
+              "nyang": 3465,
+              "item": false
+            },
+            {
+              "room": 5,
+              "creatureId": "d_spirit_well_elder",
+              "role": "miniboss",
+              "level": 78,
+              "maxHp": 170377,
+              "atkMin": 13352,
+              "atkMax": 35200,
+              "def": 967.2697118632809,
+              "harcero": 98659,
+              "xp": 69600,
+              "nyang": 14040,
+              "item": true
+            },
+            {
+              "room": 6,
+              "creatureId": "d_spirit_well_fox",
+              "role": "regular",
+              "level": 78,
+              "maxHp": 63283,
+              "atkMin": 7618,
+              "atkMax": 10415,
+              "def": 744.5045661008282,
+              "harcero": 26900,
+              "xp": 2784,
+              "nyang": 3510,
+              "item": false
+            },
+            {
+              "room": 7,
+              "creatureId": "d_spirit_well_fox",
+              "role": "regular",
+              "level": 79,
+              "maxHp": 69373,
+              "atkMin": 8352,
+              "atkMax": 11418,
+              "def": 761.2893148214547,
+              "harcero": 29471,
+              "xp": 2887,
+              "nyang": 3555,
+              "item": false
+            },
+            {
+              "room": 8,
+              "creatureId": "d_spirit_well_fox",
+              "role": "regular",
+              "level": 79,
+              "maxHp": 72434,
+              "atkMin": 8721,
+              "atkMax": 11922,
+              "def": 761.2893148214547,
+              "harcero": 30772,
+              "xp": 2887,
+              "nyang": 3555,
+              "item": false
+            },
+            {
+              "room": 9,
+              "creatureId": "d_spirit_well_fox",
+              "role": "regular",
+              "level": 80,
+              "maxHp": 78730,
+              "atkMin": 9480,
+              "atkMax": 12959,
+              "def": 784.2895316241539,
+              "harcero": 33488,
+              "xp": 2992,
+              "nyang": 3600,
+              "item": false
+            },
+            {
+              "room": 10,
+              "creatureId": "d_spirit_well_boss",
+              "role": "boss",
+              "level": 80,
+              "maxHp": 212784,
+              "atkMin": 16676,
+              "atkMax": 43968,
+              "def": 1019.5763911114001,
+              "harcero": 118881,
+              "xp": 74800,
+              "nyang": 36000,
+              "item": true
+            }
+          ]
+        },
+        "trophies": {
+          "minLevel": 30,
+          "clear": 1,
+          "heroic": 2
+        },
+        "potionCap": 3,
+        "runPay": [
+          {
+            "xp": 588413,
+            "nyang": 166900
+          },
+          {
+            "xp": 612570,
+            "nyang": 169155
+          },
+          {
+            "xp": 637380,
+            "nyang": 171410
+          },
+          {
+            "xp": 662851,
+            "nyang": 173666
+          },
+          {
+            "xp": 688992,
+            "nyang": 175921
+          },
+          {
+            "xp": 715812,
+            "nyang": 178177
+          },
+          {
+            "xp": 743319,
+            "nyang": 180432
+          },
+          {
+            "xp": 771522,
+            "nyang": 182687
+          },
+          {
+            "xp": 800430,
+            "nyang": 184943
+          },
+          {
+            "xp": 830052,
+            "nyang": 187198
+          },
+          {
+            "xp": 860395,
+            "nyang": 189454
+          },
+          {
+            "xp": 891470,
+            "nyang": 191709
+          },
+          {
+            "xp": 923284,
+            "nyang": 193964
+          },
+          {
+            "xp": 955846,
+            "nyang": 196220
+          },
+          {
+            "xp": 989166,
+            "nyang": 198475
+          },
+          {
+            "xp": 1023251,
+            "nyang": 200731
+          },
+          {
+            "xp": 1058111,
+            "nyang": 202986
+          },
+          {
+            "xp": 1093753,
+            "nyang": 205241
+          },
+          {
+            "xp": 1130188,
+            "nyang": 207497
+          }
+        ],
+        "deeper": {
+          "hp": 2,
+          "atk": 2,
+          "rewardMult": 1.5
+        },
+        "recommendedLevel": 74,
+        "rooms": [
+          {
+            "room": 1,
+            "creatureId": "d_spirit_well_lamp",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 74,
+            "maxHp": 22286,
+            "atkMin": 2805,
+            "atkMax": 3835,
+            "def": 662.6224642273625,
+            "harcero": 9683,
+            "xp": 2392,
+            "nyang": 2220,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 2,
+            "creatureId": "d_spirit_well_lamp",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 74,
+            "maxHp": 23623,
+            "atkMin": 2973,
+            "atkMax": 4065,
+            "def": 662.6224642273625,
+            "harcero": 10264,
+            "xp": 2392,
+            "nyang": 2220,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 3,
+            "creatureId": "d_spirit_well_goblin",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 75,
+            "maxHp": 26156,
+            "atkMin": 3293,
+            "atkMax": 4502,
+            "def": 684.030406481854,
+            "harcero": 11363,
+            "xp": 2487,
+            "nyang": 2250,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 4,
+            "creatureId": "d_spirit_well_goblin",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 75,
+            "maxHp": 27557,
+            "atkMin": 3469,
+            "atkMax": 4743,
+            "def": 684.030406481854,
+            "harcero": 11971,
+            "xp": 2487,
+            "nyang": 2250,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 5,
+            "creatureId": "d_spirit_well_elder",
+            "role": "miniboss",
+            "tags": [
+              "undead",
+              "boss"
+            ],
+            "level": 77,
+            "maxHp": 89488,
+            "atkMin": 7335,
+            "atkMax": 19335,
+            "def": 941.6512279325162,
+            "harcero": 52993,
+            "xp": 67075,
+            "nyang": 9240,
+            "item": true,
+            "share": 0.1
+          },
+          {
+            "room": 6,
+            "creatureId": "d_spirit_well_fox",
+            "role": "regular",
+            "tags": [
+              "undead",
+              "animal"
+            ],
+            "level": 76,
+            "maxHp": 31776,
+            "atkMin": 4000,
+            "atkMax": 5469,
+            "def": 705.7901756408928,
+            "harcero": 13807,
+            "xp": 2584,
+            "nyang": 2280,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 7,
+            "creatureId": "d_spirit_well_fox",
+            "role": "regular",
+            "tags": [
+              "undead",
+              "animal"
+            ],
+            "level": 77,
+            "maxHp": 34773,
+            "atkMin": 4378,
+            "atkMax": 5986,
+            "def": 722.1251747948744,
+            "harcero": 15124,
+            "xp": 2683,
+            "nyang": 2310,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 8,
+            "creatureId": "d_spirit_well_fox",
+            "role": "regular",
+            "tags": [
+              "undead",
+              "animal"
+            ],
+            "level": 78,
+            "maxHp": 37980,
+            "atkMin": 4782,
+            "atkMax": 6538,
+            "def": 744.5045661008282,
+            "harcero": 16511,
+            "xp": 2784,
+            "nyang": 2340,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 9,
+            "creatureId": "d_spirit_well_fox",
+            "role": "regular",
+            "tags": [
+              "undead",
+              "animal"
+            ],
+            "level": 78,
+            "maxHp": 39585,
+            "atkMin": 4985,
+            "atkMax": 6814,
+            "def": 744.5045661008282,
+            "harcero": 17209,
+            "xp": 2784,
+            "nyang": 2340,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 10,
+            "creatureId": "d_spirit_well_boss",
+            "role": "boss",
+            "tags": [
+              "undead",
+              "boss"
+            ],
+            "level": 79,
+            "maxHp": 112108,
+            "atkMin": 9190,
+            "atkMax": 24230,
+            "def": 993.2446529311167,
+            "harcero": 63983,
+            "xp": 72175,
+            "nyang": 23700,
+            "item": true,
+            "share": 0.13
+          }
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/dungeons/4",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "516e8215f2957107a99fc6180928651e5511ca30ac5a2cba1a6477780e54d098",
+      "observationId": "0254b5b40abd49f9683823a55792199fa1dce4dfe57e2926ed37946733503bce",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "dungeons",
+      "nameHu": "Kazamaták",
+      "key": "storm_bastion",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "storm_bastion",
+        "keyId": "key_storm_bastion",
+        "minLevel": 93,
+        "maxLevel": 99,
+        "keyCoins": 20,
+        "keysPerDay": 3,
+        "firstClearCoins": 25,
+        "minFreeSlots": 2,
+        "heroic": {
+          "minLevel": 99,
+          "keyCost": 2,
+          "firstClearCoins": 10,
+          "rooms": [
+            {
+              "room": 1,
+              "creatureId": "d_bastion_guard",
+              "role": "regular",
+              "level": 97,
+              "maxHp": 105080,
+              "atkMin": 12669,
+              "atkMax": 17312,
+              "def": 1177.204104033401,
+              "harcero": 44717,
+              "xp": 5083,
+              "nyang": 4365,
+              "item": false
+            },
+            {
+              "room": 2,
+              "creatureId": "d_bastion_shield",
+              "role": "regular",
+              "level": 97,
+              "maxHp": 111385,
+              "atkMin": 13430,
+              "atkMax": 18351,
+              "def": 1177.204104033401,
+              "harcero": 47401,
+              "xp": 5083,
+              "nyang": 4365,
+              "item": false
+            },
+            {
+              "room": 3,
+              "creatureId": "d_bastion_archer",
+              "role": "regular",
+              "level": 97,
+              "maxHp": 117690,
+              "atkMin": 14190,
+              "atkMax": 19390,
+              "def": 1177.204104033401,
+              "harcero": 50084,
+              "xp": 5083,
+              "nyang": 4365,
+              "item": false
+            },
+            {
+              "room": 4,
+              "creatureId": "d_bastion_storm_guard",
+              "role": "regular",
+              "level": 98,
+              "maxHp": 128456,
+              "atkMin": 15489,
+              "atkMax": 21164,
+              "def": 1206.0153941472533,
+              "harcero": 54651,
+              "xp": 5224,
+              "nyang": 4410,
+              "item": false
+            },
+            {
+              "room": 5,
+              "creatureId": "d_bastion_officer",
+              "role": "miniboss",
+              "level": 98,
+              "maxHp": 381014,
+              "atkMin": 29898,
+              "atkMax": 78819,
+              "def": 1562.5105106561898,
+              "harcero": 220774,
+              "xp": 130600,
+              "nyang": 17640,
+              "item": true
+            },
+            {
+              "room": 6,
+              "creatureId": "d_bastion_thunder_guard",
+              "role": "regular",
+              "level": 98,
+              "maxHp": 141519,
+              "atkMin": 17064,
+              "atkMax": 23316,
+              "def": 1206.0153941472533,
+              "harcero": 60209,
+              "xp": 5224,
+              "nyang": 4410,
+              "item": false
+            },
+            {
+              "room": 7,
+              "creatureId": "d_bastion_sealkeeper",
+              "role": "regular",
+              "level": 98,
+              "maxHp": 148051,
+              "atkMin": 17851,
+              "atkMax": 24393,
+              "def": 1206.0153941472533,
+              "harcero": 62988,
+              "xp": 5224,
+              "nyang": 4410,
+              "item": false
+            },
+            {
+              "room": 8,
+              "creatureId": "d_bastion_thunder_guard",
+              "role": "regular",
+              "level": 99,
+              "maxHp": 160122,
+              "atkMin": 19308,
+              "atkMax": 26383,
+              "def": 1227.5139732582395,
+              "harcero": 68112,
+              "xp": 5367,
+              "nyang": 4455,
+              "item": false
+            },
+            {
+              "room": 9,
+              "creatureId": "d_bastion_sealkeeper",
+              "role": "regular",
+              "level": 99,
+              "maxHp": 166888,
+              "atkMin": 20124,
+              "atkMax": 27497,
+              "def": 1227.5139732582395,
+              "harcero": 70990,
+              "xp": 5367,
+              "nyang": 4455,
+              "item": false
+            },
+            {
+              "room": 10,
+              "creatureId": "d_bastion_boss",
+              "role": "boss",
+              "level": 99,
+              "maxHp": 451048,
+              "atkMin": 35394,
+              "atkMax": 93310,
+              "def": 1603.4401275685752,
+              "harcero": 252308,
+              "xp": 134175,
+              "nyang": 44550,
+              "item": true
+            }
+          ]
+        },
+        "trophies": {
+          "minLevel": 30,
+          "clear": 1,
+          "heroic": 2
+        },
+        "potionCap": 3,
+        "runPay": [
+          {
+            "xp": 1167423,
+            "nyang": 209752
+          },
+          {
+            "xp": 1205467,
+            "nyang": 212008
+          },
+          {
+            "xp": 1244329,
+            "nyang": 214263
+          },
+          {
+            "xp": 1284017,
+            "nyang": 216518
+          },
+          {
+            "xp": 1324541,
+            "nyang": 218774
+          },
+          {
+            "xp": 1365909,
+            "nyang": 221029
+          },
+          {
+            "xp": 1408130,
+            "nyang": 223285
+          }
+        ],
+        "deeper": {
+          "hp": 2,
+          "atk": 2,
+          "rewardMult": 1.5
+        },
+        "recommendedLevel": 93,
+        "rooms": [
+          {
+            "room": 1,
+            "creatureId": "d_bastion_guard",
+            "role": "regular",
+            "tags": [
+              "bandit"
+            ],
+            "level": 93,
+            "maxHp": 49709,
+            "atkMin": 6267,
+            "atkMax": 8565,
+            "def": 1079.8477403229847,
+            "harcero": 21633,
+            "xp": 4539,
+            "nyang": 2790,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 2,
+            "creatureId": "d_bastion_shield",
+            "role": "regular",
+            "tags": [
+              "bandit"
+            ],
+            "level": 94,
+            "maxHp": 54815,
+            "atkMin": 6911,
+            "atkMax": 9445,
+            "def": 1100.1604807054832,
+            "harcero": 23837,
+            "xp": 4672,
+            "nyang": 2820,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 3,
+            "creatureId": "d_bastion_archer",
+            "role": "regular",
+            "tags": [
+              "bandit"
+            ],
+            "level": 95,
+            "maxHp": 60041,
+            "atkMin": 7571,
+            "atkMax": 10346,
+            "def": 1127.9825800031015,
+            "harcero": 26128,
+            "xp": 4807,
+            "nyang": 2850,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 4,
+            "creatureId": "d_bastion_storm_guard",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 96,
+            "maxHp": 65580,
+            "atkMin": 8270,
+            "atkMax": 11301,
+            "def": 1156.163052747692,
+            "harcero": 28545,
+            "xp": 4944,
+            "nyang": 2880,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 5,
+            "creatureId": "d_bastion_officer",
+            "role": "miniboss",
+            "tags": [
+              "bandit",
+              "boss"
+            ],
+            "level": 96,
+            "maxHp": 194516,
+            "atkMin": 15962,
+            "atkMax": 42085,
+            "def": 1497.0829272758576,
+            "harcero": 115265,
+            "xp": 123600,
+            "nyang": 11520,
+            "item": true,
+            "share": 0.1
+          },
+          {
+            "room": 6,
+            "creatureId": "d_bastion_thunder_guard",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 97,
+            "maxHp": 75057,
+            "atkMin": 9466,
+            "atkMax": 12934,
+            "def": 1177.204104033401,
+            "harcero": 32667,
+            "xp": 5083,
+            "nyang": 2910,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 7,
+            "creatureId": "d_bastion_sealkeeper",
+            "role": "regular",
+            "tags": [
+              "bandit"
+            ],
+            "level": 98,
+            "maxHp": 81346,
+            "atkMin": 10259,
+            "atkMax": 14019,
+            "def": 1206.0153941472533,
+            "harcero": 35395,
+            "xp": 5224,
+            "nyang": 2940,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 8,
+            "creatureId": "d_bastion_thunder_guard",
+            "role": "regular",
+            "tags": [
+              "undead"
+            ],
+            "level": 98,
+            "maxHp": 84935,
+            "atkMin": 10712,
+            "atkMax": 14637,
+            "def": 1206.0153941472533,
+            "harcero": 36957,
+            "xp": 5224,
+            "nyang": 2940,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 9,
+            "creatureId": "d_bastion_sealkeeper",
+            "role": "regular",
+            "tags": [
+              "bandit"
+            ],
+            "level": 98,
+            "maxHp": 88524,
+            "atkMin": 11165,
+            "atkMax": 15256,
+            "def": 1206.0153941472533,
+            "harcero": 38519,
+            "xp": 5224,
+            "nyang": 2940,
+            "item": false,
+            "share": 0.04
+          },
+          {
+            "room": 10,
+            "creatureId": "d_bastion_boss",
+            "role": "boss",
+            "tags": [
+              "bandit",
+              "boss"
+            ],
+            "level": 99,
+            "maxHp": 247828,
+            "atkMin": 20342,
+            "atkMax": 53630,
+            "def": 1603.4401275685752,
+            "harcero": 141786,
+            "xp": 134175,
+            "nyang": 29700,
+            "item": true,
+            "share": 0.13
+          }
+        ]
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/dungeons/5",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "3785af0275683299843e3288db3cfd08e956cea2fa6e0e6e6b72b5b7383172cc",
+      "observationId": "ddd0da7bfceb554ea485d4ffb45362f087176655ffda7fefee28897064df928f",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_hermit_crab",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_hermit_crab",
+        "map": 7,
+        "perLevel": {
+          "defMult": 0.005
+        },
+        "trait": "guard",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/18",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "2c691b5f45fc6f1e8cb67c0fd67420574006e615c06d88635ae9acce2f315235",
+      "observationId": "40a6fbb614881a7e9f1aef2906daea1c61b63e4532497307fc944069cabf63dc",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_sea_otter",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_sea_otter",
+        "map": 7,
+        "perLevel": {
+          "nyangMult": 0.01
+        },
+        "trait": "mend",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/19",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "e6543ee3bb9bf6f9d2fd5c4c43159b27dfa267a76f6d3c24478ccb70ac7736fa",
+      "observationId": "cd168349b75c3a648a25872488f3c9416ef99e4ba75f07b5af1eb0d9dad905ca",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_puffin",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_puffin",
+        "map": 7,
+        "perLevel": {
+          "evadeBonus": 0.002
+        },
+        "trait": "strike",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/20",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "da6b235ef3f8090026684938ac3cf03b00802debe1f552bee79b0de0c0c9000a",
+      "observationId": "a2eb077d889ca028b014636632675c5bbc6f81ac6ea071f495bb58344cc4a2ea",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_moon_rabbit",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_moon_rabbit",
+        "map": 8,
+        "perLevel": {
+          "xpMult": 0.01
+        },
+        "trait": "mend",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/21",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "32e04bd857caca52ebec925346dc1528713ed1ea50deecdd7e0fc60157d25726",
+      "observationId": "29681c3521629185194f7a65815e55ca308abbe0009b77a637a9ecfbb28776ca",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_spirit_fox",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_spirit_fox",
+        "map": 8,
+        "perLevel": {
+          "critBonus": 0.002
+        },
+        "trait": "strike",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/22",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "05114110d9116fc6b040dfd19febe6bdd50c43a949705cfd95647fda80d08d30",
+      "observationId": "5ee189da5a7b635295f26bb971b9f73b24d7b4085682421e728407cc8fef48c4",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_haetae_cub",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_haetae_cub",
+        "map": 8,
+        "perLevel": {
+          "hpMult": 0.005
+        },
+        "trait": "guard",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/23",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "e1113e8c517d66a61fd1b30b4dcc82698cd1b57a2ef5d856b6a194cf975a75ec",
+      "observationId": "b410d314124ae127a6f700d8f508a538e7adb73246a9bdee3a3d04e96aa3e979",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_crane_chick",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_crane_chick",
+        "map": 9,
+        "perLevel": {
+          "atkMult": 0.005
+        },
+        "trait": "strike",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/24",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "833211b0faca8a997918bee3b4c29a0cd2099ec1b4cd1827a9c106b9809fdf04",
+      "observationId": "953b1692f9f431446466b0d035908ac5bfe8c21cfa500c5251d075b2bca7c77e",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_girin_foal",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_girin_foal",
+        "map": 9,
+        "perLevel": {
+          "dropMult": 0.008
+        },
+        "trait": "mend",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/25",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "8da9841f55078c04045d7493d22c5687cf4c7ea034a5548d5c4d3f90727791ab",
+      "observationId": "cce87c043d5c312378a311aae8c0357d85918311925c176513c91b7e1b89fd99",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_cloud_yak",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_cloud_yak",
+        "map": 9,
+        "perLevel": {
+          "defMult": 0.005
+        },
+        "trait": "guard",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/26",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "e1da2e38e93ac3735b6e9250d38b8e107535a3da5790ecdf6211728df6bcdcf0",
+      "observationId": "80ea01767c39e2141aba8af667f5625550ebc05747b8ea0c2d3e1b4d3c9f698a",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_white_tiger",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_white_tiger",
+        "map": 10,
+        "perLevel": {
+          "critBonus": 0.002
+        },
+        "trait": "strike",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/27",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "d064b55bea4749ac5c3a00450b40c1d8aa574920d859b45008a6172c15a21f85",
+      "observationId": "588b22c51799c03c3453dacd36d16313e133e36d8c1af6e6eb00595f442d3fc3",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_vermilion_bird",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_vermilion_bird",
+        "map": 10,
+        "perLevel": {
+          "xpMult": 0.01
+        },
+        "trait": "mend",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/28",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "c4d8ca6ba6289c68a3df11e47b4f298a4e0f32c79f8e35d3b7fa6b3c3df9b059",
+      "observationId": "af92e12aef6ab1988dd1e7293415ed9c6cc6dccdf3f968305a7b143aa48a6c7d",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_black_tortoise",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_black_tortoise",
+        "map": 10,
+        "perLevel": {
+          "hpMult": 0.005
+        },
+        "trait": "guard",
+        "rarity": "heroic"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/29",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "2f24fe8e8f1eeb6423fb86f0a90270567b6139b645412e3db2c37af569a0e696",
+      "observationId": "64df7e51b8ac31e8785649185a079f3b12dd6ed0eb0f947e54dab2ced2e844de",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_u_spirit_well",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_u_spirit_well",
+        "map": 8,
+        "perLevel": {
+          "hpMult": 0.006
+        },
+        "trait": "guard",
+        "rarity": "unique",
+        "egg": "egg_u_spirit_well",
+        "signature": "shield_open",
+        "dungeon": "spirit_well"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/34",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
+    },
+    {
+      "id": "abde672050693d30c43511cc713d71700afd2b4492490c508f447680df0cfb3a",
+      "observationId": "368f1a94bcf6c0c94c1729cbe40c9a39a3192d41ba5dc0daf0f015e723f378f2",
+      "revision": 1,
+      "kind": "discovered",
+      "category": "pets",
+      "nameHu": "Kísérők",
+      "key": "pet_u_storm_bastion",
+      "at": "2026-12-14T14:14:50.713Z",
+      "gameVersion": "0ec548681d24",
+      "before": null,
+      "after": {
+        "id": "pet_u_storm_bastion",
+        "map": 10,
+        "perLevel": {
+          "critBonus": 0.0024
+        },
+        "trait": "strike",
+        "rarity": "unique",
+        "egg": "egg_u_storm_bastion",
+        "signature": "first_strike",
+        "dungeon": "storm_bastion"
+      },
+      "beforeStatus": null,
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/pets/types/35",
+      "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
+      "important": true
     }
   ],
   "delivered": []
