@@ -6374,6 +6374,25 @@
       "sourcePath": "/pets/types/35",
       "sourceHash": "73e79b1b93512cdad4f2072b5aeadd9cfc7c2aad2c172e1af3da871b375a013e",
       "important": true
+    },
+    {
+      "id": "8cac444fbd8ae1fd936746717990f4ff62f973a885cb9f2822c273c59736d281",
+      "observationId": "fdc513e201f9d113f355eff0b65b17416cb9dc0cc7fc7170c1bec496265a4e58",
+      "revision": 2,
+      "kind": "activated-flag",
+      "category": "features",
+      "nameHu": "Viharrang",
+      "key": "stormRank",
+      "at": "2026-12-16T21:07:23.774Z",
+      "gameVersion": "0ec548681d24",
+      "before": false,
+      "after": true,
+      "beforeStatus": "prepared",
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/features/stormRank",
+      "sourceHash": "438e803da8fdd95a8150c60dfa49021a0264db45fe899f6d5c9c50178469f3fc",
+      "important": true
     }
   ],
   "delivered": []
