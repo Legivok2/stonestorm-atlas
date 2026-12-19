@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-12-19T12:17:11.697Z",
+  "checkedAt": "2026-12-19T17:12:15.201Z",
   "gameVersion": "0ec548681d24",
   "images": [
     {
@@ -19244,9 +19244,9 @@
       "url": "https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
       "sources": [
         {
-          "url": "https://stonestorm.gg/",
+          "url": "https://stonestorm.gg/assets/FullscreenHelp-B1HhAaga.js",
           "path": "reference: https://stonestorm.gg/icons/icon-192.png?v=935f5e1d",
-          "sha256": "4e55e41eecd676adeaf18cacfe35fa4978df946475f8df59ec8492aba26be700",
+          "sha256": "02efb5fee5292627cf447e7de3db5caaa22ff24f2c7b11c1a412f62b6534b40d",
           "gameVersion": "0ec548681d24"
         }
       ],
@@ -20568,6 +20568,20 @@
       ],
       "observationIds": [
         "082de9126ef133acb914688e53bc11c86676a4b39991fd99e0bfcb4c9fee214e"
+      ]
+    },
+    {
+      "url": "https://stonestorm.gg/art/city/blacksmith.webp?v=0795ab2d",
+      "sources": [
+        {
+          "url": "https://stonestorm.gg/assets/ForgeModal-BORQnqL5.js",
+          "path": "reference: https://stonestorm.gg/art/city/blacksmith.webp?v=0795ab2d",
+          "sha256": "e9f331abf3f5b294d29bebbc14f424e65a27196d268399cf6541758c66c676c6",
+          "gameVersion": "0ec548681d24"
+        }
+      ],
+      "observationIds": [
+        "0664c0c8c14a8d9c3e2d46093b5bca73d204c0823e13573bf890f100c2080016"
       ]
     },
     {
@@ -36640,20 +36654,6 @@
       ],
       "observationIds": [
         "1e3ab481a164aae0c3bbb6f8be686e8f5adf3dc5770947a0d34ad38e117c4893"
-      ]
-    },
-    {
-      "url": "https://stonestorm.gg/art/city/blacksmith.webp?v=0795ab2d",
-      "sources": [
-        {
-          "url": "https://stonestorm.gg/assets/ForgeModal-5E5jAXs3.js",
-          "path": "reference: https://stonestorm.gg/art/city/blacksmith.webp?v=0795ab2d",
-          "sha256": "d5f5d90f3088ecfa189be94c1cfe0aaf38c6318c55d7bccf912b12fcc7855067",
-          "gameVersion": "0ec548681d24"
-        }
-      ],
-      "observationIds": [
-        "0664c0c8c14a8d9c3e2d46093b5bca73d204c0823e13573bf890f100c2080016"
       ]
     },
     {
