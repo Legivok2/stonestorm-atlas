@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "atlas-future-image-references",
-  "checkedAt": "2026-12-19T21:23:34.692Z",
+  "checkedAt": "2026-12-20T05:07:33.520Z",
   "gameVersion": "0ec548681d24",
   "images": [
     {
@@ -19328,9 +19328,9 @@
       "url": "https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
       "sources": [
         {
-          "url": "https://stonestorm.gg/assets/GameApp-CS2wtoWD.js",
+          "url": "https://stonestorm.gg/assets/InAppGate-BnYG0Ucy.js",
           "path": "reference: https://stonestorm.gg/landing/ui/logo-360.webp?v=bef45ae3",
-          "sha256": "3de35a2d3f85ab6cf30c78c081be814bd85e98d342940d76c99f48a54e08469a",
+          "sha256": "9cbd0e3d3881b9a1ed87106c58ed96d66968326b1fd435c9c2d4baaa117e211b",
           "gameVersion": "0ec548681d24"
         }
       ],
