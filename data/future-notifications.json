@@ -6393,6 +6393,25 @@
       "sourcePath": "/features/stormRank",
       "sourceHash": "438e803da8fdd95a8150c60dfa49021a0264db45fe899f6d5c9c50178469f3fc",
       "important": true
+    },
+    {
+      "id": "9945737dfc8836cd9b4a870180bd635445f145df515ed472d078f4c9daf0f69c",
+      "observationId": "e90194e3167e1981f2a4ae647361f82917bfaaa57f6b84dbc73a9a7d7d6a3be7",
+      "revision": 2,
+      "kind": "activated-flag",
+      "category": "features",
+      "nameHu": "Funkciókapcsoló",
+      "key": "guildWarSeason",
+      "at": "2026-12-22T00:40:31.225Z",
+      "gameVersion": "0ec548681d24",
+      "before": false,
+      "after": true,
+      "beforeStatus": "prepared",
+      "status": "prepared",
+      "source": "https://stonestorm.gg/api/content",
+      "sourcePath": "/features/guildWarSeason",
+      "sourceHash": "523b366f1b7e1a99bda548af19685e9606e54704cc456b693f0731efde957393",
+      "important": true
     }
   ],
   "delivered": []
