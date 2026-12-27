@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T05:51:12.007Z",
+  "checkedAt": "2026-12-27T13:24:55.552Z",
   "gameVersion": "0ec548681d24",
   "content": {
     "url": "https://stonestorm.gg/api/content",
@@ -419695,7 +419695,7 @@
     },
     "https://stonestorm.gg/assets/hirlevel-CHOn1yBD.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-CHOn1yBD.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2t2\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "5a52dee4764a38057127c349491ba8e3d80beb07fcc36cad4d9706ab846c4e58",
@@ -419703,11 +419703,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-COIfS-sw.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-COIfS-sw.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2kt\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "6fd340cb228c960c80c574ca5d1e284324dc7387d457fe49bd38ff9111f62973",
@@ -419715,11 +419716,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-CPD0VbPi.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-CPD0VbPi.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2se\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "6aeebd4215e2c2e5d630588b82cfee639afd0dc9bcfe374a5449f101c434c322",
@@ -419727,11 +419729,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-CVS0li4j.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-CVS0li4j.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2n4\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "218127bc37175160fcca5ca0c96eac3c84f5f51dc848180975e3fba8152f3b2d",
@@ -419739,11 +419742,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-CxIoLfrn.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-CxIoLfrn.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2r5\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "69928baf64a76427c3e79a6ec6627b4ef025b7a5298e5f1ff886020a5ec9a0cf",
@@ -419751,11 +419755,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-D5NQqlfo.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-D5NQqlfo.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2k0\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "0c8adc0063a2dcf57f89d46ddbf049aa6c906c17e047a4aaa2685334e5c2271e",
@@ -419763,11 +419768,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-DCembHpM.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-DCembHpM.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2pi\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "4b3d7a37e64059038a97911cfadc81b5080fd0789edc0bdc3f78f9b1912d5a3d",
@@ -419775,11 +419781,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-DGbAHerZ.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-DGbAHerZ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2xh\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "c93fedc88665d1becc54f10891eab0eb0b9c302044b4624395a6aa4884ba8d05",
@@ -419787,11 +419794,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-DJu4ERW1.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-DJu4ERW1.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2j8\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "af6d90a460ced694437fe8f1711f60bd8cf081cecb0ccac50eda23ddc049606d",
@@ -419799,15 +419807,137 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-DLK4C4iK.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-DLK4C4iK.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2og\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "5bd25539443980022553deed5373a41e71ab83296ce5d3fb99b721234044b4ab",
       "bytes": 12707,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true,
+      "unchanged": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-DLvXVd-6.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-DLvXVd-6.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2yx\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "5c1a94ed849b844168ab3dbf30bfede5eb3618d0a8d7d5e3c76416206b48b5ef",
+      "bytes": 15172,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-DyMmvv24.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-DyMmvv24.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-22e\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "e84fd0d0548a60a33bbf769b6ef7411d752f0f0d3a0e102ca17feca6a5d9d65a",
+      "bytes": 8494,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-EhS3cQhg.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-EhS3cQhg.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2lg\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "590407792447124637d7c74bace4caa57cc063cb289973109658d01429cd30b1",
+      "bytes": 9554,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-fY4Xz6XZ.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-fY4Xz6XZ.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2nu\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "ed0e202730775d98fd4d3d2e3cc29f0f9aed4da03e726b6dd4369da4c3c5c338",
+      "bytes": 9548,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-HowO6ykI.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-HowO6ykI.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2oj\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "f2bc8793cbd308d8583cd9042946f0c83124fc15f30f33336a76ee885c53c1e6",
+      "bytes": 9362,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-iayIWGwW.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-iayIWGwW.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2rk\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "97f26c466e201f9a23455d44b17a743c6d3eff6cfd750583e70abe5cf2f03257",
+      "bytes": 9173,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-mjsvdvU5.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-mjsvdvU5.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2ln\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "75aea1d2ee5af93c2003da6aecfb71fdafa6ec28ea02cdf3708df1767e77cb99",
+      "bytes": 9557,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-PMdwPsIM.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-PMdwPsIM.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2mu\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "e2c9b65d10316f5395bc136aba9c6d2717cc0e3a18ed4169620deaa7c3f26cba",
+      "bytes": 9339,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-Rmjzd_Y9.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-Rmjzd_Y9.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2iz\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "bdd4f294b55c77edfc0af9d8195c37bc5c40fc1fa4bfd96dfa17b65ead4d79e3",
+      "bytes": 8932,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/hirlevel-W0roDpdZ.js": {
+      "url": "https://stonestorm.gg/assets/hirlevel-W0roDpdZ.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-2nb\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "154e7713d52fa037f4d352b036af072a25b90cdf80920f5f75aecff296c1349e",
+      "bytes": 9217,
       "references": [],
       "kind": "public-client",
       "language": null,
