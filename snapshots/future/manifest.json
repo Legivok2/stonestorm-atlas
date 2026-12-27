@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T13:24:55.552Z",
+  "checkedAt": "2026-12-27T22:20:38.199Z",
   "gameVersion": "0ec548681d24",
   "content": {
     "url": "https://stonestorm.gg/api/content",
@@ -419825,7 +419825,7 @@
     },
     "https://stonestorm.gg/assets/hirlevel-DLvXVd-6.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-DLvXVd-6.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2yx\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "5c1a94ed849b844168ab3dbf30bfede5eb3618d0a8d7d5e3c76416206b48b5ef",
@@ -419833,11 +419833,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-DyMmvv24.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-DyMmvv24.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-22e\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "e84fd0d0548a60a33bbf769b6ef7411d752f0f0d3a0e102ca17feca6a5d9d65a",
@@ -419845,11 +419846,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-EhS3cQhg.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-EhS3cQhg.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2lg\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "590407792447124637d7c74bace4caa57cc063cb289973109658d01429cd30b1",
@@ -419857,11 +419859,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-fY4Xz6XZ.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-fY4Xz6XZ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2nu\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "ed0e202730775d98fd4d3d2e3cc29f0f9aed4da03e726b6dd4369da4c3c5c338",
@@ -419869,11 +419872,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-HowO6ykI.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-HowO6ykI.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2oj\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "f2bc8793cbd308d8583cd9042946f0c83124fc15f30f33336a76ee885c53c1e6",
@@ -419881,11 +419885,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-iayIWGwW.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-iayIWGwW.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2rk\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "97f26c466e201f9a23455d44b17a743c6d3eff6cfd750583e70abe5cf2f03257",
@@ -419893,11 +419898,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-mjsvdvU5.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-mjsvdvU5.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2ln\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "75aea1d2ee5af93c2003da6aecfb71fdafa6ec28ea02cdf3708df1767e77cb99",
@@ -419905,11 +419911,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-PMdwPsIM.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-PMdwPsIM.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2mu\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "e2c9b65d10316f5395bc136aba9c6d2717cc0e3a18ed4169620deaa7c3f26cba",
@@ -419917,11 +419924,12 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-Rmjzd_Y9.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-Rmjzd_Y9.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2iz\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "bdd4f294b55c77edfc0af9d8195c37bc5c40fc1fa4bfd96dfa17b65ead4d79e3",
@@ -419929,15 +419937,137 @@
       "references": [],
       "kind": "public-client",
       "language": null,
-      "observedThisCheck": true
+      "observedThisCheck": true,
+      "unchanged": true
     },
     "https://stonestorm.gg/assets/hirlevel-W0roDpdZ.js": {
       "url": "https://stonestorm.gg/assets/hirlevel-W0roDpdZ.js",
-      "status": 200,
+      "status": "cached",
       "etag": "\"dno71bv9sv7k-2nb\"",
       "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
       "sha256": "154e7713d52fa037f4d352b036af072a25b90cdf80920f5f75aecff296c1349e",
       "bytes": 9217,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true,
+      "unchanged": true
+    },
+    "https://stonestorm.gg/assets/impresszum-_rIFih1M.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-_rIFih1M.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1ba\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "76ef82e8cca863f80ab5cec6d516ec662cf953d866665c35482ccb2edb4c7484",
+      "bytes": 4503,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-5ApsDqtI.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-5ApsDqtI.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1l1\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "33f26184947c6cdab22129b2c45f666448306c57b9711ec42e283c8f3bed9b8c",
+      "bytes": 6532,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-7_g_8H3Y.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-7_g_8H3Y.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1cs\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "79f72de0c5c4498a6f338485d4bdf629ac609be3ca3f0a7ac2b429dbdff46937",
+      "bytes": 4179,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-B9QNIqN3.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-B9QNIqN3.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1nb\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "61a6930602eedf5105f39a48d5ee14a8017c53d80e224d06ceb81d063fef8c6f",
+      "bytes": 6739,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-BhsDybVR.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-BhsDybVR.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1b7\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "5bfdd7d9092675993605624cae48db307462d3e00c96c600ae9ccfe60f986725",
+      "bytes": 3892,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-BHxeCvWA.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-BHxeCvWA.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1gf\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "847fc00bb16b03f611c73b4980d1db4fee42fea342b3ac41788db4d8213a464e",
+      "bytes": 4114,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-BjGHgT4P.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-BjGHgT4P.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1ev\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "d7a56615dca8ed8b36e1dfdbb71c8ad55ba1e44ce98e69b87c6e2de959bde128",
+      "bytes": 4054,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-BN4q5n0b.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-BN4q5n0b.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1go\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "92318c9123877c2b53c869a5274a7b7a807fec322a1577b7f93375aa03cdb0a7",
+      "bytes": 4058,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-BQWhY3eP.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-BQWhY3eP.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1eb\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "9282420fe01ed4577f7cf9f084004095d90c7314198c9875eda1030813bf7280",
+      "bytes": 4373,
+      "references": [],
+      "kind": "public-client",
+      "language": null,
+      "observedThisCheck": true
+    },
+    "https://stonestorm.gg/assets/impresszum-BRAuZMy4.js": {
+      "url": "https://stonestorm.gg/assets/impresszum-BRAuZMy4.js",
+      "status": 200,
+      "etag": "\"dno71bv9sv7k-1n9\"",
+      "lastModified": "Fri, 18 Dec 2026 21:57:51 GMT",
+      "sha256": "debb6ff3657b9dbe53c2f3eddf5dfdf5bfdb829e41e0b786781eca68fa6548ac",
+      "bytes": 6401,
       "references": [],
       "kind": "public-client",
       "language": null,
